@@ -23,8 +23,8 @@ links:
     url: "https://www.endofrance.org/"
     source: "EndoFrance (association de patientes)"
     description: "Informations, témoignages et annuaire des centres experts en endométriose."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste spécialisée en santé de la femme"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

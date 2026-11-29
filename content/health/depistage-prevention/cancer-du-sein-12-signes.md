@@ -23,8 +23,8 @@ links:
     url: "https://knowyourlemons.org/"
     source: "Know Your Lemons / Worldwide Breast Cancer"
     description: "Campagne internationale à l'origine de l'image des 12 citrons illustrant les signes du cancer du sein (image ci-dessous)."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste spécialisée en santé de la femme"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

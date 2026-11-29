@@ -19,8 +19,8 @@ links:
     url: "https://www.planning-familial.org/fr"
     source: "Planning Familial"
     description: "Consultations gratuites et anonymes pour les mineur·es, information sur la contraception."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste spécialisée en santé de la femme"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

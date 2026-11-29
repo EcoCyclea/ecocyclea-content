@@ -23,8 +23,8 @@ links:
     url: "https://www.santepubliquefrance.fr/maladies-a-caracteristiques-genetiques/infection-a-papillomavirus-hpv"
     source: "Santé publique France"
     description: "Dossier sur les HPV : transmission, cancers associés et politique de vaccination en France."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste spécialisée en santé de la femme"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

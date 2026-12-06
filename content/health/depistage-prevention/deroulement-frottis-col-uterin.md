@@ -23,8 +23,11 @@ links:
     url: "https://www.santepubliquefrance.fr/maladies-a-caracteristiques-genetiques/infection-a-papillomavirus-hpv"
     source: "Santé publique France"
     description: "Tout savoir sur le HPV, responsable de la quasi-totalité des cancers du col de l'utérus : transmission, vaccination et dépistage."
-publishedAt: "2026-12-02"
-status: draft
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Médecin généraliste"
+validatedAt: "2026-12-06"
+publishedAt: "2026-12-06"
+status: published
 ---
 
 Le **frottis du col de l'utérus** (ou frottis cervico-utérin) est l'examen de référence pour **dépister le cancer du col de l'utérus**. Il consiste à prélever superficiellement des cellules sur le col de l'utérus, afin de les examiner au microscope et/ou de rechercher la présence d'un **papillomavirus à haut risque (HPV-HR)**. L'examen est **indolore** et dure **moins de cinq minutes**.

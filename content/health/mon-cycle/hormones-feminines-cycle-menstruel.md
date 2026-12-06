@@ -15,8 +15,11 @@ links:
     url: "https://www.questionsexualite.fr/comprendre-la-conception-et-la-grossesse/la-sexualite-reproductive/le-cycle-menstruel"
     source: "QuestionSexualité (Santé publique France)"
     description: "Le déroulement du cycle menstruel étape par étape, sur le portail officiel de Santé publique France."
-publishedAt: "2026-12-01"
-status: draft
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Médecin généraliste"
+validatedAt: "2026-12-06"
+publishedAt: "2026-12-06"
+status: published
 ---
 
 Tes hormones sexuelles féminines sont de deux types : les **œstrogènes** (estradiol, estrone et estriol) et la **progestérone**. Elles sont sécrétées par tes ovaires selon un rythme cyclique — le **cycle menstruel** — dont les règles sont la manifestation visible. De la puberté à la ménopause, tu connais environ 500 cycles, dont la succession est interrompue par les grossesses. Ce cycle est lui-même piloté par deux hormones produites par ton cerveau : la **FSH** (hormone folliculostimulante) et la **LH** (hormone lutéinisante).

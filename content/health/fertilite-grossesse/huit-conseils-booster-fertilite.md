@@ -19,8 +19,11 @@ links:
     url: "https://www.has-sante.fr/jcms/p_3041191/fr/projet-de-grossesse-informations-messages-de-prevention-examens-a-proposer"
     source: "Haute Autorité de santé"
     description: "La recommandation de la HAS sur la consultation préconceptionnelle et les examens à proposer avant une grossesse."
-publishedAt: "2026-12-02"
-status: draft
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Médecin généraliste"
+validatedAt: "2026-12-06"
+publishedAt: "2026-12-06"
+status: published
 ---
 
 Quand le bébé ne vient pas tout de suite, on a parfois envie d'agir. Bonne nouvelle : **certains facteurs de fertilité se travaillent au quotidien**, avant même toute prise en charge médicale. Charlotte Régnier-Vigouroux, naturopathe et micro-nutritionniste spécialisée dans la fertilité, prodigue **huit conseils simples** — certains évidents, d'autres plus subtils — pour booster naturellement ta fertilité (et celle de ton couple).

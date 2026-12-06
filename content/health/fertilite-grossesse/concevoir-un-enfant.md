@@ -23,8 +23,11 @@ links:
     url: "https://www.ameli.fr/assure/sante/devenir-parent/concevoir-un-enfant/consultation-et-mode-de-vie-en-vue-d-une-grossesse/modifier-ses-habitudes-de-vie-avant-d-etre-enceinte"
     source: "Ameli (Assurance Maladie)"
     description: "Alimentation équilibrée, activité physique, tabac, alcool et perturbateurs endocriniens : les bonnes pratiques à adopter dès le projet de grossesse."
-publishedAt: "2026-12-02"
-status: draft
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Médecin généraliste"
+validatedAt: "2026-12-06"
+publishedAt: "2026-12-06"
+status: published
 ---
 
 Tu as un projet d'enfant ? La première étape consiste à **prendre rendez-vous avec un professionnel de santé** — médecin généraliste, gynécologue ou sage-femme — pour une **consultation préconceptionnelle**. L'objectif : démarrer et vivre ta grossesse dans les meilleures conditions possibles.

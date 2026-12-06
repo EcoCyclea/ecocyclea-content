@@ -7,8 +7,14 @@
       "slug": "rejeanne",
       "tagline": "Lingerie menstruelle brevetée, fabriquée en France",
       "description": "Culottes menstruelles conçues et assemblées dans des ateliers français, en coton bio et tissus certifiés OEKO-TEX Standard 100, avec une technologie absorbante brevetée sans nanoparticules d'argent.",
-      "categories": ["culottes-menstruelles"],
-      "labels": ["made-in-france", "oeko-tex", "gots"],
+      "categories": [
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "made-in-france",
+        "oeko-tex",
+        "gots"
+      ],
       "sustainabilityHighlights": [
         "Coton biologique certifié",
         "Assemblage en ateliers français",
@@ -22,7 +28,9 @@
       "priceRange": "€€€",
       "reviewedBy": "Équipe Ecocyclea",
       "reviewedAt": "2026-11-27",
-      "regions": ["fr-FR"]
+      "regions": [
+        "fr-FR"
+      ]
     },
     {
       "id": "brand-0005",
@@ -30,8 +38,12 @@
       "slug": "fleurcup",
       "tagline": "La coupe menstruelle fabriquée en France",
       "description": "Coupe menstruelle en silicone médical platine (USP Classe VI), fabriquée en France, sans BPA, phtalates ni parfum. Deux tailles pour s'adapter au flux, jusqu'à 10 ans d'utilisation.",
-      "categories": ["coupe-menstruelle"],
-      "labels": ["made-in-france"],
+      "categories": [
+        "coupe-menstruelle"
+      ],
+      "labels": [
+        "made-in-france"
+      ],
       "sustainabilityHighlights": [
         "Fabrication en France",
         "Silicone médical platine USP Classe VI",
@@ -45,7 +57,9 @@
       "priceRange": "€",
       "reviewedBy": "Équipe Ecocyclea",
       "reviewedAt": "2026-11-27",
-      "regions": ["fr-FR"]
+      "regions": [
+        "fr-FR"
+      ]
     },
     {
       "id": "brand-0006",
@@ -53,8 +67,13 @@
       "slug": "organyc",
       "tagline": "Tampons et serviettes 100 % coton bio certifié",
       "description": "Protections jetables en coton 100 % biologique certifié, sans chlore ni parfum, à l'efficacité cliniquement prouvée pour les peaux sensibles. Disponibles en magasins bio et en pharmacie en France.",
-      "categories": ["tampons-serviettes-bio"],
-      "labels": ["gots", "vegan"],
+      "categories": [
+        "tampons-serviettes-bio"
+      ],
+      "labels": [
+        "gots",
+        "vegan"
+      ],
       "sustainabilityHighlights": [
         "Coton 100 % biologique certifié",
         "Sans chlore ni parfum",
@@ -68,7 +87,9 @@
       "priceRange": "€€",
       "reviewedBy": "Équipe Ecocyclea",
       "reviewedAt": "2026-11-27",
-      "regions": ["fr-FR"]
+      "regions": [
+        "fr-FR"
+      ]
     },
     {
       "id": "brand-0007",
@@ -76,8 +97,15 @@
       "slug": "biolunes",
       "tagline": "Protections lavables cousues main en Bretagne",
       "description": "Serviettes hygiéniques lavables et culottes menstruelles en coton bio certifié GOTS, confectionnées à la commande en petites séries dans un atelier en Bretagne, avec des fils certifiés OEKO-TEX.",
-      "categories": ["zero-dechet", "culottes-menstruelles"],
-      "labels": ["made-in-france", "gots", "oeko-tex"],
+      "categories": [
+        "zero-dechet",
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "made-in-france",
+        "gots",
+        "oeko-tex"
+      ],
       "sustainabilityHighlights": [
         "Coton bio certifié GOTS",
         "Cousu main dans un atelier breton",
@@ -91,7 +119,9 @@
       "priceRange": "€€",
       "reviewedBy": "Équipe Ecocyclea",
       "reviewedAt": "2026-11-27",
-      "regions": ["fr-FR"]
+      "regions": [
+        "fr-FR"
+      ]
     },
     {
       "id": "brand-0008",
@@ -99,8 +129,13 @@
       "slug": "we-are-jolies",
       "tagline": "Lingerie bio et inclusive, engagée auprès d'associations",
       "description": "Lingerie en coton bio certifié GOTS et tissus OEKO-TEX Standard 100, pensée pour tous les corps avec une gamme de tailles étendue. La marque soutient régulièrement des associations engagées pour les femmes.",
-      "categories": ["lingerie-soins"],
-      "labels": ["gots", "oeko-tex"],
+      "categories": [
+        "lingerie-soins"
+      ],
+      "labels": [
+        "gots",
+        "oeko-tex"
+      ],
       "sustainabilityHighlights": [
         "Coton bio certifié GOTS",
         "Tissus OEKO-TEX Standard 100",
@@ -114,7 +149,415 @@
       "priceRange": "€€",
       "reviewedBy": "Équipe Ecocyclea",
       "reviewedAt": "2026-11-27",
-      "regions": ["fr-FR"]
+      "regions": [
+        "fr-FR"
+      ]
+    },
+    {
+      "id": "brand-0009",
+      "name": "Dans Ma Culotte",
+      "slug": "dans-ma-culotte",
+      "tagline": "Culottes menstruelles en coton bio, cousues en France",
+      "description": "Culottes menstruelles en coton biologique certifié GOTS, assemblées dans des ateliers français. Gamme de tailles étendue et motifs colorés, avec des packagings sans plastique.",
+      "categories": [
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "made-in-france",
+        "gots",
+        "oeko-tex"
+      ],
+      "sustainabilityHighlights": [
+        "Coton bio certifié GOTS",
+        "Assemblage en ateliers français",
+        "Tissus OEKO-TEX Standard 100",
+        "Packaging sans plastique",
+        "Gamme de tailles étendue"
+      ],
+      "score": 85,
+      "rubricVersion": "1.0",
+      "url": "https://dansmaculotte.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@dansmaculotte"
+    },
+    {
+      "id": "brand-0010",
+      "name": "La Culotte Parisienne",
+      "slug": "la-culotte-parisienne",
+      "tagline": "La culotte menstruelle fabriquée en France, pensée pour durer",
+      "description": "Culottes menstruelles conçues à Paris et fabriquées dans des ateliers français, en coton bio et dentelle certifiée OEKO-TEX. Garantie 2 ans, réparable en atelier.",
+      "categories": [
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "made-in-france",
+        "oeko-tex"
+      ],
+      "sustainabilityHighlights": [
+        "Fabrication en ateliers français",
+        "Coton bio et dentelle OEKO-TEX",
+        "Garantie 2 ans et réparabilité",
+        "Réutilisable plusieurs années",
+        "Marque française indépendante"
+      ],
+      "score": 82,
+      "rubricVersion": "1.0",
+      "url": "https://www.laculotteparisienne.com/",
+      "priceRange": "€€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@laculotteparisienne"
+    },
+    {
+      "id": "brand-0011",
+      "name": "Mademoiselle Culotte",
+      "slug": "mademoiselle-culotte",
+      "tagline": "Culottes menstruelles en coton bio, au design affirmé",
+      "description": "Culottes menstruelles en coton biologique certifié, produites en Europe dans des ateliers audités, avec des tissus OEKO-TEX. Designs graphiques et engagement associatif régulier.",
+      "categories": [
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "gots",
+        "oeko-tex"
+      ],
+      "sustainabilityHighlights": [
+        "Coton bio certifié GOTS",
+        "Ateliers audités en Europe",
+        "Tissus OEKO-TEX Standard 100",
+        "Designs graphiques engagés",
+        "Réutilisable plusieurs années"
+      ],
+      "score": 76,
+      "rubricVersion": "1.0",
+      "url": "https://mademoiselleculotte.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@mademoiselleculotte"
+    },
+    {
+      "id": "brand-0012",
+      "name": "Underprotection",
+      "slug": "underprotection",
+      "tagline": "Culottes menstruelles fabriquées en France, certifiées B Corp",
+      "description": "Culottes menstruelles fabriquées en France en coton bio et Tencel, certifiées B Corp. La marque finance des programmes d'éducation à la santé menstruelle dans les collèges.",
+      "categories": [
+        "culottes-menstruelles"
+      ],
+      "labels": [
+        "made-in-france",
+        "b-corp",
+        "oeko-tex"
+      ],
+      "sustainabilityHighlights": [
+        "Certification B Corp",
+        "Fabrication en France",
+        "Coton bio et Tencel",
+        "Programme d’éducation menstruelle",
+        "Réutilisable plusieurs années"
+      ],
+      "score": 80,
+      "rubricVersion": "1.0",
+      "url": "https://underprotection.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@underprotection"
+    },
+    {
+      "id": "brand-0013",
+      "name": "Be'Cup",
+      "slug": "becup",
+      "tagline": "La coupe menstruelle fabriquée en France depuis 2011",
+      "description": "Coupe menstruelle en silicone médical fabriquée en France (Drôme), première coupe menstruelle française. Silicone de grade médical, sans BPA ni phtalates, jusqu'à 10 ans d'utilisation.",
+      "categories": [
+        "coupe-menstruelle"
+      ],
+      "labels": [
+        "made-in-france"
+      ],
+      "sustainabilityHighlights": [
+        "Fabriquée en France (Drôme)",
+        "Silicone médical de grade supérieur",
+        "Sans BPA ni phtalates",
+        "Jusqu'à 10 ans d'utilisation",
+        "Pionnière française depuis 2011"
+      ],
+      "score": 83,
+      "rubricVersion": "1.0",
+      "url": "https://www.becup.fr/",
+      "priceRange": "€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@becup_official"
+    },
+    {
+      "id": "brand-0014",
+      "name": "Claricup",
+      "slug": "claricup",
+      "tagline": "Coupe menstruelle en silicone médical, fabriquée en France",
+      "description": "Coupe menstruelle en silicone médical platine fabriquée en France, proposée en plusieurs tailles et coloris. Tige ergonomique et stérilisation facilitée, jusqu'à 10 ans d'utilisation.",
+      "categories": [
+        "coupe-menstruelle"
+      ],
+      "labels": [
+        "made-in-france"
+      ],
+      "sustainabilityHighlights": [
+        "Silicone médical platine",
+        "Fabrication française",
+        "Plusieurs tailles et coloris",
+        "Jusqu'à 10 ans d'utilisation",
+        "Sans BPA, phtalates ni parfum"
+      ],
+      "score": 81,
+      "rubricVersion": "1.0",
+      "url": "https://www.claricup.com/",
+      "priceRange": "€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@claricup"
+    },
+    {
+      "id": "brand-0015",
+      "name": "Jho",
+      "slug": "jho",
+      "tagline": "Tampons en coton bio, sans plastique ni chlore",
+      "description": "Tampons en coton 100 % biologique certifié, sans applicateur plastique, sans chlore ni parfum. Marque française engagée pour la précarité menstruelle avec des dons à des associations.",
+      "categories": [
+        "tampons-serviettes-bio"
+      ],
+      "labels": [
+        "gots",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "Coton 100 % bio certifié",
+        "Sans applicateur plastique",
+        "Sans chlore ni parfum",
+        "Marque française engagée",
+        "Dons contre la précarité menstruelle"
+      ],
+      "score": 77,
+      "rubricVersion": "1.0",
+      "url": "https://www.jho.co/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@jho.co"
+    },
+    {
+      "id": "brand-0016",
+      "name": "Natracare",
+      "slug": "natracare",
+      "tagline": "Protections bio compostables, certifiées vegan et B Corp",
+      "description": "Serviettes et tampons en coton biologique certifié, sans chlore ni plastique, avec des emballages compostables. Entreprise certifiée B Corp et vegan, distribuée en France.",
+      "categories": [
+        "tampons-serviettes-bio"
+      ],
+      "labels": [
+        "gots",
+        "vegan",
+        "b-corp"
+      ],
+      "sustainabilityHighlights": [
+        "Coton bio certifié",
+        "Emballages compostables sans plastique",
+        "Certifiée B Corp et vegan",
+        "Sans chlore ni parfum",
+        "Disponible en France"
+      ],
+      "score": 79,
+      "rubricVersion": "1.0",
+      "url": "https://www.natracare.com/fr/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@natracare"
+    },
+    {
+      "id": "brand-0017",
+      "name": "1083",
+      "slug": "1083",
+      "tagline": "Sous-vêtements et lingerie fabriqués en France, en coton bio",
+      "description": "Marque de sous-vêtements et lingerie fabriquée à 100 % en France, en coton biologique et matières recyclées. 1083 signifie le nombre de kilomètres entre le point le plus au nord et le plus au sud de la France.",
+      "categories": [
+        "lingerie-soins"
+      ],
+      "labels": [
+        "made-in-france",
+        "gots"
+      ],
+      "sustainabilityHighlights": [
+        "Fabrication 100 % en France",
+        "Coton biologique certifié",
+        "Matières recyclées",
+        "Modèles durables et intemporels",
+        "Marque française indépendante"
+      ],
+      "score": 84,
+      "rubricVersion": "1.0",
+      "url": "https://www.1083.fr/",
+      "priceRange": "€€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@1083.fr"
+    },
+    {
+      "id": "brand-0018",
+      "name": "Pachamamaï",
+      "slug": "pachamamai",
+      "tagline": "Cosmétiques solides bio et vegan, fabriqués en Drôme",
+      "description": "Cosmétiques solides (shampoings, savons, déodorants) certifiés Ecocert et vegan, fabriqués en France dans la Drôme avec des huiles essentielles bio. Zéro bouteille plastique.",
+      "categories": [
+        "zero-dechet",
+        "lingerie-soins"
+      ],
+      "labels": [
+        "ecocert",
+        "vegan",
+        "made-in-france"
+      ],
+      "sustainabilityHighlights": [
+        "Certification Ecocert",
+        "Formules 100 % d’origine naturelle",
+        "Fabriqué en Drôme, France",
+        "Zéro bouteille plastique",
+        "Certifié vegan"
+      ],
+      "score": 86,
+      "rubricVersion": "1.0",
+      "url": "https://www.pachamamai.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@pachamamai"
+    },
+    {
+      "id": "brand-0019",
+      "name": "Slow Cosmétique",
+      "slug": "slow-cosmetique",
+      "tagline": "Cosmétiques solides certifiés Ecocert, fabriqués en France",
+      "description": "Laboratoire de cosmétiques solides (soins visage, corps, cheveux) certifiés Ecocert Cosmos Organic, fabriqués en France. Recettes minimalistes, zéro déchet, recharges disponibles.",
+      "categories": [
+        "zero-dechet",
+        "lingerie-soins"
+      ],
+      "labels": [
+        "ecocert",
+        "made-in-france"
+      ],
+      "sustainabilityHighlights": [
+        "Certifié Ecocert Cosmos Organic",
+        "Fabriqué en France",
+        "Recettes minimalistes zéro déchet",
+        "Recharges disponibles",
+        "Sans ingrédient controversé"
+      ],
+      "score": 84,
+      "rubricVersion": "1.0",
+      "url": "https://www.slow-cosmetique.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@slowcosmetique"
+    },
+    {
+      "id": "brand-0020",
+      "name": "La Droguerie Écologique",
+      "slug": "la-droguerie-ecologique",
+      "tagline": "Produits d’entretien écologiques et rechargeables en vrac",
+      "description": "Produits d'entretien écologiques certifiés Ecocert, proposés en vrac et en recharges pour limiter les emballages. Fabriqués en France à partir de matières premières d'origine naturelle.",
+      "categories": [
+        "zero-dechet"
+      ],
+      "labels": [
+        "ecocert"
+      ],
+      "sustainabilityHighlights": [
+        "Certifié Ecocert",
+        "Vrac et recharges anti-emballage",
+        "Fabriqué en France",
+        "Matières premières naturelles",
+        "Réduit les déchets ménagers"
+      ],
+      "score": 72,
+      "rubricVersion": "1.0",
+      "url": "https://www.la-droguerie-ecologique.com/",
+      "priceRange": "€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@ladroguerieecologique"
+    },
+    {
+      "id": "brand-0021",
+      "name": "Savons de Joya",
+      "slug": "savons-de-joya",
+      "tagline": "Savons surgras saponifiés à froid, fabriqués en France",
+      "description": "Savons surgras saponifiés à froid en Drôme, certifiés Ecocert, surgras à l'huile d'olive bio pour les peaux sensibles. Emballages en papier recyclé, fabriqués en France.",
+      "categories": [
+        "lingerie-soins"
+      ],
+      "labels": [
+        "made-in-france",
+        "ecocert"
+      ],
+      "sustainabilityHighlights": [
+        "Saponification à froid en Drôme",
+        "Certifié Ecocert",
+        "Surgras à l’huile d’olive bio",
+        "Peaux sensibles",
+        "Emballage papier recyclé"
+      ],
+      "score": 75,
+      "rubricVersion": "1.0",
+      "url": "https://www.savonsdejoya.com/",
+      "priceRange": "€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-06",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@savonsdejoya"
     }
   ]
 }

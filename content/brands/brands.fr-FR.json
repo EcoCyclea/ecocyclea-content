@@ -98,7 +98,6 @@
       "tagline": "Protections lavables cousues main en Bretagne",
       "description": "Serviettes hygiéniques lavables et culottes menstruelles en coton bio certifié GOTS, confectionnées à la commande en petites séries dans un atelier en Bretagne, avec des fils certifiés OEKO-TEX.",
       "categories": [
-        "zero-dechet",
         "culottes-menstruelles"
       ],
       "labels": [
@@ -130,7 +129,7 @@
       "tagline": "Lingerie bio et inclusive, engagée auprès d'associations",
       "description": "Lingerie en coton bio certifié GOTS et tissus OEKO-TEX Standard 100, pensée pour tous les corps avec une gamme de tailles étendue. La marque soutient régulièrement des associations engagées pour les femmes.",
       "categories": [
-        "lingerie-soins"
+        "lingerie"
       ],
       "labels": [
         "gots",
@@ -409,7 +408,7 @@
       "tagline": "Sous-vêtements et lingerie fabriqués en France, en coton bio",
       "description": "Marque de sous-vêtements et lingerie fabriquée à 100 % en France, en coton biologique et matières recyclées. 1083 signifie le nombre de kilomètres entre le point le plus au nord et le plus au sud de la France.",
       "categories": [
-        "lingerie-soins"
+        "lingerie"
       ],
       "labels": [
         "made-in-france",
@@ -440,8 +439,7 @@
       "tagline": "Cosmétiques solides bio et vegan, fabriqués en Drôme",
       "description": "Cosmétiques solides (shampoings, savons, déodorants) certifiés Ecocert et vegan, fabriqués en France dans la Drôme avec des huiles essentielles bio. Zéro bouteille plastique.",
       "categories": [
-        "zero-dechet",
-        "lingerie-soins"
+        "beaute-soins"
       ],
       "labels": [
         "ecocert",
@@ -473,8 +471,7 @@
       "tagline": "Cosmétiques solides certifiés Ecocert, fabriqués en France",
       "description": "Laboratoire de cosmétiques solides (soins visage, corps, cheveux) certifiés Ecocert Cosmos Organic, fabriqués en France. Recettes minimalistes, zéro déchet, recharges disponibles.",
       "categories": [
-        "zero-dechet",
-        "lingerie-soins"
+        "beaute-soins"
       ],
       "labels": [
         "ecocert",
@@ -505,7 +502,7 @@
       "tagline": "Produits d’entretien écologiques et rechargeables en vrac",
       "description": "Produits d'entretien écologiques certifiés Ecocert, proposés en vrac et en recharges pour limiter les emballages. Fabriqués en France à partir de matières premières d'origine naturelle.",
       "categories": [
-        "zero-dechet"
+        "maison-entretien"
       ],
       "labels": [
         "ecocert"
@@ -535,7 +532,7 @@
       "tagline": "Savons surgras saponifiés à froid, fabriqués en France",
       "description": "Savons surgras saponifiés à froid en Drôme, certifiés Ecocert, surgras à l'huile d'olive bio pour les peaux sensibles. Emballages en papier recyclé, fabriqués en France.",
       "categories": [
-        "lingerie-soins"
+        "beaute-soins"
       ],
       "labels": [
         "made-in-france",
@@ -558,6 +555,70 @@
         "fr-FR"
       ],
       "instagram": "@savonsdejoya"
+    },
+    {
+      "id": "brand-0022",
+      "name": "Aroma-Zone",
+      "slug": "aroma-zone",
+      "tagline": "Cosmétiques et aromathérapie bio à faire soi-même, fabriqués en France",
+      "description": "Huiles végétales, huiles essentielles et ingrédients cosmétiques certifiés biologiques pour fabriquer soi-même ses soins à la maison, avec recettes guidées et contrôle qualité sur chaque lot, fabriqués en France.",
+      "categories": [
+        "beaute-soins"
+      ],
+      "labels": [
+        "made-in-france",
+        "ecocert",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "Ingrédients cosmétiques certifiés bio",
+        "Fabrication en France",
+        "Recettes DIY guidées pour faire ses propres soins",
+        "Contrôle qualité sur chaque lot",
+        "Formulation vegan"
+      ],
+      "score": 78,
+      "rubricVersion": "1.0",
+      "url": "https://www.aroma-zone.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-07",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@aromazone"
+    },
+    {
+      "id": "brand-0023",
+      "name": "Love & Green",
+      "slug": "love-green",
+      "tagline": "Protections hygiéniques en coton bio certifié, fabriquées en France",
+      "description": "Serviettes et tampons en coton 100 % biologique certifié, fabriqués en France, sans chlore ni parfum, avec des emballages compostables et un programme de lutte contre la précarité menstruelle.",
+      "categories": [
+        "tampons-serviettes-bio"
+      ],
+      "labels": [
+        "gots",
+        "made-in-france",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "Coton 100 % biologique certifié GOTS",
+        "Fabrication en France",
+        "Sans chlore ni parfum",
+        "Emballages compostables",
+        "Programme solidaire contre la précarité menstruelle"
+      ],
+      "score": 80,
+      "rubricVersion": "1.0",
+      "url": "https://www.loveandgreen.fr/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-07",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@loveandgreen_fr"
     }
   ]
 }

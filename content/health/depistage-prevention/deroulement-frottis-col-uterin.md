@@ -23,8 +23,8 @@ links:
     url: "https://www.santepubliquefrance.fr/maladies-a-caracteristiques-genetiques/infection-a-papillomavirus-hpv"
     source: "Santé publique France"
     description: "Tout savoir sur le HPV, responsable de la quasi-totalité des cancers du col de l'utérus : transmission, vaccination et dépistage."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-12-06"
 publishedAt: "2026-12-06"
 status: published
@@ -63,6 +63,10 @@ Quelques conseils pour que le prélèvement se passe dans les meilleures conditi
 4. Il recueille ensuite d'autres cellules au niveau de l'endocol avec un **écouvillon** (un grand coton-tige), voire une petite brosse.
 5. Les cellules sont étalées sur des lames de verre et fixées, ou placées dans un liquide qui permettra aussi la recherche du HPV (test HPV-HR).
 6. Le spéculum est retiré : l'examen est terminé.
+
+![Schéma illustré du dépistage du cancer du col de l'utérus : prélèvement des cellules sur le col avec un spéculum, puis analyse au laboratoire](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/202306_Cervical_Cancer_Screening.svg/1280px-202306_Cervical_Cancer_Screening.svg.png)
+
+*Schéma : « Cervical Cancer Screening » — TogoTV / DBCLS, licence CC-BY-4.0, via Wikimedia Commons.*
 
 Le professionnel transmet ensuite au laboratoire les informations utiles à l'analyse : ton âge, une éventuelle grossesse, la date de tes dernières règles, ta contraception, ta ménopause, tes antécédents et les résultats de ton dernier frottis.
 

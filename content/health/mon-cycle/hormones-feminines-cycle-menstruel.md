@@ -15,8 +15,8 @@ links:
     url: "https://www.questionsexualite.fr/comprendre-la-conception-et-la-grossesse/la-sexualite-reproductive/le-cycle-menstruel"
     source: "QuestionSexualité (Santé publique France)"
     description: "Le déroulement du cycle menstruel étape par étape, sur le portail officiel de Santé publique France."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-12-06"
 publishedAt: "2026-12-06"
 status: published

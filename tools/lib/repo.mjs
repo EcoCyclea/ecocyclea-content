@@ -23,6 +23,7 @@ export const HEALTH_CATEGORIES = [
   'contraception',
   'depistage-prevention',
   'ist',
+  'endometriose',
   'fertilite-grossesse',
   'menopause',
 ];
@@ -31,8 +32,9 @@ export const BRAND_CATEGORIES = [
   'culottes-menstruelles',
   'coupe-menstruelle',
   'tampons-serviettes-bio',
-  'zero-dechet',
-  'lingerie-soins',
+  'lingerie',
+  'beaute-soins',
+  'maison-entretien',
 ];
 
 /**

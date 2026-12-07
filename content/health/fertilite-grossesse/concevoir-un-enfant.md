@@ -23,8 +23,8 @@ links:
     url: "https://www.ameli.fr/assure/sante/devenir-parent/concevoir-un-enfant/consultation-et-mode-de-vie-en-vue-d-une-grossesse/modifier-ses-habitudes-de-vie-avant-d-etre-enceinte"
     source: "Ameli (Assurance Maladie)"
     description: "Alimentation équilibrée, activité physique, tabac, alcool et perturbateurs endocriniens : les bonnes pratiques à adopter dès le projet de grossesse."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-12-06"
 publishedAt: "2026-12-06"
 status: published

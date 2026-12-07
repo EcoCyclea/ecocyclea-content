@@ -19,8 +19,8 @@ links:
     url: "https://www.has-sante.fr/jcms/p_3041191/fr/projet-de-grossesse-informations-messages-de-prevention-examens-a-proposer"
     source: "Haute Autorité de santé"
     description: "La recommandation de la HAS sur la consultation préconceptionnelle et les examens à proposer avant une grossesse."
-validatedBy: "Dr Anne-Julie Verriere"
-validatedByTitle: "Médecin généraliste"
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
 validatedAt: "2026-12-06"
 publishedAt: "2026-12-06"
 status: published

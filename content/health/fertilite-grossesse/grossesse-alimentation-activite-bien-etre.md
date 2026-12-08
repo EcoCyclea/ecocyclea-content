@@ -19,8 +19,11 @@ links:
     url: "https://www.ameli.fr/assure/sante/themes/grossesse"
     source: "Assurance Maladie (Ameli)"
     description: "Le suivi de la grossesse, le dépistage et la prise en charge du diabète gestationnel expliqués par l'Assurance Maladie."
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-08"
 publishedAt: "2026-12-08"
-status: draft
+status: published
 ---
 
 Tu attends un bébé et tu te poses beaucoup de questions ? Bonne nouvelle : vivre une grossesse sereine repose sur des gestes simples. Bien manger, bouger régulièrement et prendre quelques précautions — sans arrêter de te faire plaisir. Ce guide résume l'essentiel, pendant la grossesse comme après la naissance.

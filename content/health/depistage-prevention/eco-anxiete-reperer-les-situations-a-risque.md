@@ -20,7 +20,10 @@ links:
     source: "Santé publique France — La Santé en action n°467 (octobre 2024)"
     description: "Dossier officiel sur la détresse climatique : éco-anxiété, solastalgie et éco-deuil, et rôle protecteur de la nature pour la santé mentale."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 Canicules à répétition, sécheresses, incendies : le changement climatique et l'érosion de la biodiversité occupent une place croissante dans nos vies et parfois dans nos pensées, au point de provoquer de l'inquiétude. Ces réactions ont un nom : l'**éco-anxiété**.

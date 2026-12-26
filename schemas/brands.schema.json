@@ -24,7 +24,6 @@
           "score",
           "rubricVersion",
           "url",
-          "priceRange",
           "reviewedBy",
           "reviewedAt"
         ],
@@ -46,7 +45,8 @@
                 "tampons-serviettes-bio",
                 "lingerie",
                 "beaute-soins",
-                "maison-entretien"
+                "maison-entretien",
+                "associations"
               ]
             }
           },

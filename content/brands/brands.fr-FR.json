@@ -619,6 +619,37 @@
         "fr-FR"
       ],
       "instagram": "@loveandgreen_fr"
+    },
+    {
+      "id": "brand-0024",
+      "name": "Cut by Fred",
+      "slug": "cut-by-fred",
+      "tagline": "Produits capillaires clean, vegan et fabriqués en France",
+      "description": "Produits capillaires composés à 97-98 % d’ingrédients d’origine naturelle, sans silicone ni parfum synthétique, vegan et biodégradables. Marque créée par le coiffeur Frédéric Birault, adaptée à tous les types de cheveux, fabriquée en France.",
+      "categories": [
+        "beaute-soins"
+      ],
+      "labels": [
+        "made-in-france",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "97-98 % d’ingrédients d’origine naturelle",
+        "Formules vegan et biodégradables",
+        "Sans silicone ni parfum synthétique",
+        "Fabriqué en France",
+        "Emballages éco-responsables et recharges disponibles"
+      ],
+      "score": 82,
+      "rubricVersion": "1.0",
+      "url": "https://cutbyfred.com/",
+      "priceRange": "€€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-26",
+      "regions": [
+        "fr-FR"
+      ],
+      "instagram": "@cutbyfred"
     }
   ]
 }

@@ -16,7 +16,10 @@ links:
     source: "QuestionSexualité (Santé publique France)"
     description: "Le portail officiel d'information sur la santé sexuelle, la contraception et la grossesse, édité par Santé publique France."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 La page « Sexualité » du **CNGOF** (Collège national des gynécologues et obstétriciens français) passe en revue six grands thèmes. Voici un résumé de chacun.

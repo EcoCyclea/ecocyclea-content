@@ -24,7 +24,10 @@ links:
     source: "Ameli (Assurance Maladie)"
     description: "Les traitements symptomatiques : mesures hygiéno-diététiques, traitements hormonaux anti-androgènes et, dans certains cas, chirurgie ovarienne."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 Le **syndrome des ovaires polykystiques** — SOPK, aussi appelé **syndrome métabolique, ovarien et polyendocrinien (SMOP)** — est un trouble hormonal fréquent chez les femmes en âge d'avoir des enfants. C'est la **première cause d'infertilité féminine** et la maladie endocrinienne la plus fréquente.

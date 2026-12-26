@@ -30,13 +30,23 @@ Ne jamais committer `.secrets/` (voir `.gitignore`).
 
 ## 2. Publication manuelle (hors CI)
 
+Le build produit **un flux signé par langue** (`SUPPORTED_LOCALES` dans
+`tools/lib/repo.mjs`, ex. `fr-FR` + `en-FR`) : `manifest.<locale>.json`,
+`articles.<locale>.json`, `brands.<locale>.json` (voir ADR-0013 — le calendrier de
+dépistage, donnée pays, n'est émis que pour la locale par défaut `fr-FR`).
+Les traductions d'articles vivent dans `content/translations/<lang>/` (même `id`
+que l'article source).
+
 ```bash
 cd tools
 FEED_SIGNING_PRIVATE_KEY="$(cat ../.secrets/feed-signing-private.pem)" node build-feed.mjs
 # (CDN_BASE_URL non passé : le défaut de tools/lib/repo.mjs = URL publique R2, tant que
 #  le CNAME cdn.ecocyclea.fr n'est pas posé — c'est le seul endroit à changer ensuite)
-# upload :
-aws s3 cp dist/manifest.fr-FR.json s3://$S3_BUCKET/feeds/fr-FR/latest/ --endpoint-url $S3_ENDPOINT ...
+# upload (une commande par locale) :
+for LOCALE in fr-FR en-FR; do
+  aws s3 cp dist/ s3://$S3_BUCKET/feeds/$LOCALE/latest/ --recursive --exclude '*' \
+    --include "*.$LOCALE.json" --endpoint-url $S3_ENDPOINT ...
+done
 # (mêmes commandes que .github/workflows/content.yml, job publish)
 ```
 

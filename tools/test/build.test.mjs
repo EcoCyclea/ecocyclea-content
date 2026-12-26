@@ -70,6 +70,53 @@ test('build-feed signe un manifeste vérifiable (Ed25519) avec les sha256 des co
   assert.equal(readFileSync(path.join(DIST, 'feed-public-key.hex'), 'utf8').trim(), pubRaw.toString('hex'));
 });
 
+test('build-feed construit un flux en-FR : mêmes id, contenu traduit, manifeste signé', () => {
+  const { publicKey, privateKey } = generateKeyPairSync('ed25519');
+  const privPem = privateKey.export({ type: 'pkcs8', format: 'pem' }).toString();
+  const pubRaw = publicKey.export({ type: 'spki', format: 'der' }).subarray(-32);
+  const pubKey = createPublicKey({
+    key: Buffer.concat([Buffer.from('302a300506032b6570032100', 'hex'), pubRaw]),
+    format: 'der',
+    type: 'spki',
+  });
+  const DIST2 = mkdtempSync(path.join(tmpdir(), 'feed-dist-en-'));
+
+  execFileSync(process.execPath, ['build-feed.mjs'], {
+    cwd: TOOLS,
+    env: { ...process.env, FEED_SIGNING_PRIVATE_KEY: privPem, FEED_DIST_DIR: DIST2 },
+    stdio: 'pipe',
+  });
+
+  const manifestEn = JSON.parse(readFileSync(path.join(DIST2, 'manifest.en-FR.json'), 'utf8'));
+  assert.equal(manifestEn.locale, 'en-FR');
+  assert.ok(manifestEn.payload.files['articles.en-FR.json'], 'articles.en-FR.json dans le manifeste');
+  assert.ok(manifestEn.payload.files['brands.en-FR.json'], 'brands.en-FR.json dans le manifeste');
+  assert.ok(!manifestEn.payload.files['screening-schedule.en-FR.json'], 'pas de calendrier de dépistage hors locale par défaut (donnée pays)');
+
+  // signature valide
+  const canonicalize = (v) =>
+    v === null || typeof v !== 'object'
+      ? JSON.stringify(v)
+      : Array.isArray(v)
+        ? '[' + v.map(canonicalize).join(',') + ']'
+        : '{' + Object.keys(v).sort().map((k) => JSON.stringify(k) + ':' + canonicalize(v[k])).join(',') + '}';
+  const ok = verify(null, Buffer.from(canonicalize(manifestEn.payload), 'utf8'), pubKey, Buffer.from(manifestEn.signature, 'hex'));
+  assert.ok(ok, 'signature Ed25519 du manifeste en-FR valide');
+
+  // parité des id avec le flux fr-FR + contenu réellement traduit
+  const fr = JSON.parse(readFileSync(path.join(DIST2, 'articles.fr-FR.json'), 'utf8'));
+  const en = JSON.parse(readFileSync(path.join(DIST2, 'articles.en-FR.json'), 'utf8'));
+  const frIds = fr.articles.map((a) => a.id).sort();
+  const enIds = en.articles.map((a) => a.id).sort();
+  assert.deepEqual(enIds, frIds, 'mêmes id d\'articles dans les deux langues');
+  const sample = en.articles.find((a) => a.id === 'art-0003');
+  assert.ok(sample, 'art-0003 présent en en-FR');
+  assert.match(sample.title, /contraception/i);
+  assert.notEqual(sample.title, fr.articles.find((a) => a.id === 'art-0003').title, 'titre traduit, pas recopié');
+  assert.ok(sample.validatedBy && sample.validatedAt, 'sign-off repris dans la traduction');
+  for (const a of en.articles) assert.ok(a.readingMinutes >= 1, 'readingMinutes recalculé sur le corps traduit');
+});
+
 test('build-feed échoue si la validation échoue', () => {
   // On ne peut pas modifier le vrai contenu ici ; on vérifie juste qu'un build
   // sans clé et sans DEV_EPHEMERAL_KEY échoue proprement.

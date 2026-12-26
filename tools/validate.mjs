@@ -11,7 +11,7 @@
  * Usage : node validate.mjs   (exit 1 si erreurs)
  * Export : validateAll({ root }) → { errors: string[], warnings: string[] }
  */
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -22,6 +22,9 @@ import {
   BRAND_CATEGORIES,
   RUBRIC_VERSION,
   MIN_PUBLISH_SCORE,
+  DEFAULT_LOCALE,
+  SUPPORTED_LOCALES,
+  TRANSLATIONS_DIR,
 } from './lib/repo.mjs';
 import { parseArticleFile, computeReadingMinutes } from './lib/frontmatter.mjs';
 
@@ -79,6 +82,7 @@ export function validateAll(root = REPO_ROOT) {
   // ---------- Articles ----------
   const seenIds = new Set();
   const seenSlugs = new Set();
+  const publishedSlugs = new Set();
   const healthDir = path.join(contentDir, 'health');
   const articleFiles = walk(healthDir).filter((f) => f.endsWith('.md'));
 
@@ -111,6 +115,7 @@ export function validateAll(root = REPO_ROOT) {
     if (seenSlugs.has(data.slug)) errors.push(`${rel}: slug '${data.slug}' en doublon`);
     seenIds.add(data.id);
     seenSlugs.add(data.slug);
+    if (data.status === 'published') publishedSlugs.add(data.slug);
 
     // Liens : HTTPS uniquement, pas d'identifiants dans l'URL
     data.links.forEach((link, i) => {
@@ -146,6 +151,68 @@ export function validateAll(root = REPO_ROOT) {
   }
 
   if (articleFiles.length === 0) warnings.push('Aucun article trouvé sous content/health/');
+
+  // ---------- Traductions (content/translations/<lang>/) ----------
+  // Chaque traduction partage l'id/slug de son article source (locale par défaut) :
+  // c'est ce qui garantit « le même article, traduit ». Un article publié sans
+  // traduction produit un warning (repli sur la langue par défaut au build).
+  if (existsSync(TRANSLATIONS_DIR)) {
+    for (const lang of readdirSync(TRANSLATIONS_DIR)) {
+      const langDir = path.join(TRANSLATIONS_DIR, lang);
+      if (!statSync(langDir).isDirectory()) continue;
+      const locale = SUPPORTED_LOCALES.find((l) => l.split('-')[0] === lang);
+      if (!locale) {
+        errors.push(`content/translations/${lang}: langue '${lang}' hors SUPPORTED_LOCALES (${SUPPORTED_LOCALES.join(', ')})`);
+        continue;
+      }
+      const translationFiles = walk(langDir).filter((f) => f.endsWith('.md'));
+      const seenTranslationSlugs = new Set();
+      for (const file of translationFiles) {
+        const rel = path.relative(root, file);
+        let parsed;
+        try {
+          parsed = parseArticleFile(file);
+        } catch (err) {
+          errors.push(err.message);
+          continue;
+        }
+        const { data } = parsed;
+        if (!articleSchema(data)) {
+          for (const e of articleSchema.errors) errors.push(`${rel}: schéma frontmatter: ${e.instancePath || '/'} ${e.message}`);
+          continue;
+        }
+        const fileSlug = path.basename(file, '.md');
+        if (data.slug !== fileSlug) errors.push(`${rel}: slug '${data.slug}' ≠ nom de fichier '${fileSlug}'`);
+        const dirCategory = path.basename(path.dirname(file));
+        if (!HEALTH_CATEGORIES.includes(dirCategory)) {
+          errors.push(`${rel}: dossier de catégorie '${dirCategory}' hors liste blanche (${HEALTH_CATEGORIES.join(', ')})`);
+        } else if (data.category !== dirCategory) {
+          errors.push(`${rel}: category '${data.category}' ≠ dossier '${dirCategory}'`);
+        }
+        if (seenTranslationSlugs.has(data.slug)) errors.push(`${rel}: slug '${data.slug}' en doublon dans translations/${lang}`);
+        seenTranslationSlugs.add(data.slug);
+        // Parité avec la source : l'id doit exister dans content/health/ et le slug correspondre
+        if (!seenIds.has(data.id)) {
+          errors.push(`${rel}: id '${data.id}' sans article source correspondant dans content/health/ — la traduction doit partager l'id de son article fr`);
+        } else if (!seenSlugs.has(data.slug)) {
+          errors.push(`${rel}: slug '${data.slug}' sans article source correspondant dans content/health/`);
+        }
+        data.links.forEach((link, i) => {
+          if (!isHttpsUrl(link.url)) {
+            errors.push(`${rel}: links[${i}].url '${link.url}' doit être une URL HTTPS valide sans identifiants`);
+          }
+        });
+        if (data.status === 'published' && (!data.validatedBy || !data.validatedAt)) {
+          errors.push(`${rel}: status 'published' exige validatedBy et validatedAt (repris du sign-off de l'article source)`);
+        }
+      }
+      for (const slug of publishedSlugs) {
+        if (!seenTranslationSlugs.has(slug)) {
+          warnings.push(`content/translations/${lang}: l'article publié '${slug}' n'a pas de traduction — repli sur ${DEFAULT_LOCALE} au build`);
+        }
+      }
+    }
+  }
 
   // ---------- Calendrier de dépistage gynécologique ----------
   const schedulePath = path.join(contentDir, 'screening', 'schedule.fr-FR.json');

@@ -25,7 +25,7 @@
           "type": "object",
           "minProperties": 1,
           "patternProperties": {
-            "^[a-z-]+\\.fr-FR\\.json$": {
+            "^[a-z-]+\\.[a-z]{2}-[A-Z]{2}\\.json$": {
               "type": "object",
               "required": ["url", "sha256"],
               "additionalProperties": false,

@@ -2,8 +2,8 @@
 
 **« Marques engagées »** – French ecological menstrual & intimate care brands
 
-Version: 1.1
-Date: November 22, 2026
+Version: 1.2
+Date: December 26, 2026
 Status: Draft
 
 > **Note d'implémentation (v1.1, [ADR-0001](adr/0001-platform-react-native.md)) :** l'app
@@ -44,7 +44,7 @@ An in-app directory of ecological French brands for menstrual and intimate care 
 
 ### Browsing
 
-- Filter by category: `culottes menstruelles`, `cups`, `tampons & serviettes bio`, `zéro déchet`, `lingerie/soins`
+- Filter by category: `culottes menstruelles`, `coupe menstruelle`, `tampons & serviettes bio`, `lingerie`, `beauté & soins`, `maison & entretien`, `associations` (v1.2 — acteurs non commerciaux : précarité menstruelle, collecte, recyclage ; `priceRange` non affiché pour cette catégorie)
 - Filter by labels: Made in France, GOTS, OEKO-TEX, Ecocert, B Corp, etc.
 - Search by name.
 

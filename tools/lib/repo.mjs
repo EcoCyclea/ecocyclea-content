@@ -42,6 +42,7 @@ export const BRAND_CATEGORIES = [
   'lingerie',
   'beaute-soins',
   'maison-entretien',
+  'associations',
 ];
 
 /**

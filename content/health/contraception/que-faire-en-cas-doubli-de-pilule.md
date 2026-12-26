@@ -20,7 +20,10 @@ links:
     source: "Assurance Maladie (Ameli)"
     description: "Rappel des méthodes contraceptives, de leur prise en charge et des recours possibles (pharmacie, planning familial, médecin, sage-femme)."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 Un comprimé oublié arrive à tout le monde. **Ce n'est pas automatiquement un échec de contraception** : la conduite à tenir dépend du **délai** écoulé et du **moment du cycle** (début, milieu ou fin de plaquette). Voici les grands principes, puis un outil pour dérouler ta situation pas à pas.

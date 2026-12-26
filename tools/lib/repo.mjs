@@ -12,7 +12,14 @@ export const DIST_DIR = process.env.FEED_DIST_DIR
   : path.join(REPO_ROOT, 'dist');
 export const DOCS_DIR = path.join(REPO_ROOT, 'docs');
 
+// Langue par défaut du flux (marché France first).
 export const LOCALE = 'fr-FR';
+// Langues pour lesquelles un flux éditorial est publié (une par répertoire
+// content/translations/<lang>/). La langue est indépendante du pays : le
+// calendrier de dépistage (screening/) reste un document par pays (fr-FR).
+export const DEFAULT_LOCALE = 'fr-FR';
+export const SUPPORTED_LOCALES = ['fr-FR', 'en-FR'];
+export const TRANSLATIONS_DIR = path.join(CONTENT_DIR, 'translations');
 export const RUBRIC_VERSION = '1.0';
 export const STALENESS_MONTHS = 12;
 export const WORDS_PER_MINUTE = 200;

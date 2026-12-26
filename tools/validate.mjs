@@ -72,6 +72,10 @@ export function validateAll(root = REPO_ROOT) {
   );
   const labelIds = new Set(labelsCatalog.labels.map((l) => l.id));
 
+  const screeningSchema = ajv.compile(
+    JSON.parse(readFileSync(path.join(schemasDir, 'screening-schedule.schema.json'), 'utf8')),
+  );
+
   // ---------- Articles ----------
   const seenIds = new Set();
   const seenSlugs = new Set();
@@ -142,6 +146,47 @@ export function validateAll(root = REPO_ROOT) {
   }
 
   if (articleFiles.length === 0) warnings.push('Aucun article trouvé sous content/health/');
+
+  // ---------- Calendrier de dépistage gynécologique ----------
+  const schedulePath = path.join(contentDir, 'screening', 'schedule.fr-FR.json');
+  try {
+    const scheduleDoc = JSON.parse(readFileSync(schedulePath, 'utf8'));
+    if (!screeningSchema(scheduleDoc)) {
+      for (const e of screeningSchema.errors) {
+        errors.push(`screening/schedule.fr-FR.json: schéma: ${e.instancePath || '/'} ${e.message}`);
+      }
+    } else {
+      if (!isHttpsUrl(scheduleDoc.source.url)) {
+        errors.push(`screening/schedule.fr-FR.json: source.url '${scheduleDoc.source.url}' doit être une URL HTTPS valide`);
+      }
+      const seenExamIds = new Set();
+      for (const [i, exam] of scheduleDoc.exams.entries()) {
+        const where = `screening/schedule.fr-FR.json: exams[${i}] (${exam.id})`;
+        if (seenExamIds.has(exam.id)) errors.push(`${where}: id d'examen en doublon`);
+        seenExamIds.add(exam.id);
+        const s = exam.schedule;
+        if (s.kind === 'age-schedule') {
+          if (s.ages.some((a) => a >= s.untilAge)) {
+            errors.push(`${where}: un âge de la liste doit être strictement inférieur à untilAge (${s.untilAge})`);
+          }
+        }
+        if (s.kind === 'interval-by-age' && s.fromAge >= s.untilAge) {
+          errors.push(`${where}: fromAge (${s.fromAge}) doit être strictement inférieur à untilAge (${s.untilAge})`);
+        }
+      }
+      // Règle éditoriale : publié ⇒ sign-off gynécologue (mêmes exigences que les articles)
+      if (scheduleDoc.status === 'published') {
+        if (!scheduleDoc.validatedBy || !scheduleDoc.validatedAt) {
+          errors.push(`screening/schedule.fr-FR.json: status 'published' exige validatedBy et validatedAt (sign-off gynécologue)`);
+        }
+        if (isValidDate(scheduleDoc.validatedAt) && isValidDate(scheduleDoc.publishedAt) && scheduleDoc.validatedAt > scheduleDoc.publishedAt) {
+          errors.push(`screening/schedule.fr-FR.json: validatedAt (${scheduleDoc.validatedAt}) est postérieur à publishedAt (${scheduleDoc.publishedAt})`);
+        }
+      }
+    }
+  } catch (err) {
+    errors.push(`screening/schedule.fr-FR.json: lecture/JSON invalide: ${err.message}`);
+  }
 
   // ---------- Marques ----------
   const brandsPath = path.join(contentDir, 'brands', 'brands.fr-FR.json');

@@ -77,6 +77,13 @@ function main() {
 
   const brandsDoc = JSON.parse(readFileSync(path.join(CONTENT_DIR, 'brands', `brands.${LOCALE}.json`), 'utf8'));
 
+  // Calendrier de dépistage : publié uniquement si status=published (sign-off requis, voir validate.mjs)
+  const scheduleDoc = JSON.parse(readFileSync(path.join(CONTENT_DIR, 'screening', `schedule.${LOCALE}.json`), 'utf8'));
+  const scheduleFeed =
+    scheduleDoc.status === 'published'
+      ? { version, locale: LOCALE, generatedAt, schedule: scheduleDoc }
+      : null;
+
   const articlesFeed = { version, locale: LOCALE, generatedAt, rubricVersion: RUBRIC_VERSION, articles };
   const brandsFeed = { version, locale: LOCALE, generatedAt, rubricVersion: brandsDoc.rubricVersion, brands: brandsDoc.brands };
 
@@ -86,6 +93,7 @@ function main() {
   for (const [name, doc] of [
     [`articles.${LOCALE}.json`, articlesFeed],
     [`brands.${LOCALE}.json`, brandsFeed],
+    ...(scheduleFeed ? [[`screening-schedule.${LOCALE}.json`, scheduleFeed]] : []),
   ]) {
     const buf = Buffer.from(JSON.stringify(doc, null, 2) + '\n', 'utf8');
     files[name] = { url: feedUrl(LOCALE, name, 'latest'), sha256: sha256(buf), bytes: buf.length };

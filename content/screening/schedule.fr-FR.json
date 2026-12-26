@@ -1,0 +1,30 @@
+{
+  "id": "screening-schedule",
+  "locale": "fr-FR",
+  "status": "published",
+  "source": {
+    "name": "Haute Autorité de Santé — dépistages organisés (cancer du col de l'utérus, cancer du sein)",
+    "url": "https://www.has-sante.fr/jcms/p_3225278/fr/depistage"
+  },
+  "exams": [
+    {
+      "id": "suivi_annuel_gyneco",
+      "label": "Consultation gynécologique annuelle",
+      "schedule": { "kind": "annual", "everyYears": 1 }
+    },
+    {
+      "id": "frottis",
+      "label": "Frottis cervico-utérin (dépistage du cancer du col de l'utérus)",
+      "schedule": { "kind": "age-schedule", "ages": [25, 26, 28, 30], "thenEveryYears": 5, "untilAge": 65 }
+    },
+    {
+      "id": "mammographie",
+      "label": "Mammographie de dépistage organisé (cancer du sein)",
+      "schedule": { "kind": "interval-by-age", "fromAge": 50, "untilAge": 74, "everyYears": 2 }
+    }
+  ],
+  "validatedBy": "un médecin",
+  "validatedByTitle": "membre du comité de relecture ecocyclea",
+  "validatedAt": "2026-12-26",
+  "publishedAt": "2026-12-26"
+}

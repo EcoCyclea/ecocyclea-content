@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ecocyclea.fr/schemas/screening-schedule.schema.json",
+  "title": "Ecocyclea — calendrier de dépistage gynécologique (signé)",
+  "type": "object",
+  "required": ["id", "locale", "status", "source", "exams"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "const": "screening-schedule" },
+    "locale": { "const": "fr-FR" },
+    "status": { "enum": ["draft", "published", "retracted"] },
+    "source": {
+      "type": "object",
+      "required": ["name", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "exams": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "schedule"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "enum": ["suivi_annuel_gyneco", "frottis", "mammographie"] },
+          "label": { "type": "string", "minLength": 5, "maxLength": 120 },
+          "schedule": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": ["kind", "everyYears"],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": { "const": "annual" },
+                  "everyYears": { "const": 1 }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["kind", "ages", "thenEveryYears", "untilAge"],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": { "const": "age-schedule" },
+                  "ages": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 12,
+                    "items": { "type": "integer", "minimum": 1, "maximum": 120 }
+                  },
+                  "thenEveryYears": { "type": "integer", "minimum": 1, "maximum": 20 },
+                  "untilAge": { "type": "integer", "minimum": 1, "maximum": 120 }
+                }
+              },
+              {
+                "type": "object",
+                "required": ["kind", "fromAge", "untilAge", "everyYears"],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": { "const": "interval-by-age" },
+                  "fromAge": { "type": "integer", "minimum": 1, "maximum": 120 },
+                  "untilAge": { "type": "integer", "minimum": 1, "maximum": 120 },
+                  "everyYears": { "type": "integer", "minimum": 1, "maximum": 20 }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "validatedBy": { "type": "string", "minLength": 2, "maxLength": 80 },
+    "validatedByTitle": { "type": "string", "minLength": 2, "maxLength": 80 },
+    "validatedAt": { "type": "string", "format": "date" },
+    "publishedAt": { "type": "string", "format": "date" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "published" } } },
+      "then": { "required": ["validatedBy", "validatedByTitle", "validatedAt", "publishedAt"] }
+    }
+  ]
+}

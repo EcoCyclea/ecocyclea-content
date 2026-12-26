@@ -28,7 +28,10 @@ links:
     source: "Ministère chargé de la Santé (IVG.gouv.fr)"
     description: "Le site officiel d'information sur l'interruption volontaire de grossesse en France : droits, démarches, délais et lieux de prise en charge."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 En France, **toute femme enceinte, majeure ou mineure, peut choisir d'interrompre sa grossesse** (IVG, interruption volontaire de grossesse), dans le respect du délai légal. Voici l'essentiel à savoir.

@@ -28,7 +28,10 @@ links:
     source: "French Ministry of Health (IVG.gouv.fr)"
     description: "The official French website on voluntary termination of pregnancy: rights, steps, time limits and where to get care."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "a physician"
+validatedByTitle: "member of the ecocyclea review committee"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 In France, **any pregnant woman, adult or minor, can choose to terminate her pregnancy** (IVG, voluntary termination of pregnancy), within the legal time limit. Here is what you need to know.

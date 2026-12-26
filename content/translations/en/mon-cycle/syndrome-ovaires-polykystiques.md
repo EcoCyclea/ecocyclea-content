@@ -24,7 +24,10 @@ links:
     source: "Ameli (Assurance Maladie)"
     description: "Symptomatic treatments: lifestyle measures, anti-androgen hormone treatments and, in some cases, ovarian surgery."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "a physician"
+validatedByTitle: "member of the ecocyclea review committee"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 **Polycystic ovary syndrome** — PCOS — is a common hormonal condition in women of childbearing age. It is the **leading cause of female infertility** and the most frequent endocrine disorder.

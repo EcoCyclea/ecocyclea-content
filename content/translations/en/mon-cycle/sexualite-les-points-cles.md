@@ -16,7 +16,10 @@ links:
     source: "QuestionSexualité (Santé publique France)"
     description: "The official portal for information on sexual health, contraception and pregnancy, published by Santé publique France."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "a physician"
+validatedByTitle: "member of the ecocyclea review committee"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 The CNGOF's (French College of Gynaecologists and Obstetricians) « Sexualité » page reviews six major topics. Here is a summary of each.

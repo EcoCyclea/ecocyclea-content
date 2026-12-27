@@ -645,7 +645,7 @@
       "url": "https://cutbyfred.com/",
       "priceRange": "€€€",
       "reviewedBy": "Équipe Ecocyclea",
-      "reviewedAt": "2026-12-26",
+      "reviewedAt": "2026-12-07",
       "regions": [
         "fr-FR"
       ],
@@ -653,6 +653,32 @@
     },
     {
       "id": "brand-0025",
+      "name": "Règles Élémentaires",
+      "slug": "regles-elementaires",
+      "tagline": "L'association qui lutte contre la précarité menstruelle et fait avancer la justice menstruelle",
+      "description": "Association fondée en 2015 qui organise la collecte et la redistribution de protections périodiques pour les personnes en situation de précarité, sensibilise à la santé menstruelle et milite pour un meilleur encadrement des produits menstruels, de leur composition à leur fin de vie.",
+      "categories": [
+        "associations"
+      ],
+      "labels": [],
+      "sustainabilityHighlights": [
+        "29 millions de protections redistribuées depuis 2015",
+        "Collectes solidaires et lutte contre la précarité menstruelle",
+        "18 000 jeunes sensibilisé·es à la santé menstruelle",
+        "Plaidoyer pour la transparence de la composition des protections",
+        "Mobilisation pour la fin de vie et le recyclage des produits menstruels"
+      ],
+      "score": 90,
+      "rubricVersion": "1.0",
+      "url": "https://www.regleselementaires.com",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-26",
+      "regions": [
+        "fr-FR"
+      ]
+    },
+    {
+      "id": "brand-0026",
       "name": "Comme Avant",
       "slug": "comme-avant",
       "tagline": "Cosmétiques solides et zéro déchet fabriqués en France",

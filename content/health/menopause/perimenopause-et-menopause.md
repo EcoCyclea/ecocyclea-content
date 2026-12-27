@@ -20,8 +20,8 @@ links:
     source: "Assurance Maladie (ameli.fr)"
     description: "Traitements possibles (THM et alternatives), conseils d'hygiène de vie et précautions, sur le site officiel de l'Assurance Maladie."
 publishedAt: "2026-12-26"
-validatedBy: "un médecin"
-validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Gynécologue-obstétricienne"
 validatedAt: "2026-12-26"
 status: published
 ---

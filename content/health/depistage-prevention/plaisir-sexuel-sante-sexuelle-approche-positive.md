@@ -1,5 +1,5 @@
 ---
-id: art-0015
+id: art-0020
 slug: plaisir-sexuel-sante-sexuelle-approche-positive
 category: depistage-prevention
 title: "Plaisir sexuel et santé sexuelle : l'approche positive de l'OMS"

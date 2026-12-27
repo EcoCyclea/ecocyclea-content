@@ -1,5 +1,5 @@
 ---
-id: art-0014
+id: art-0021
 slug: vaginisme-comprendre-et-accompagner
 category: depistage-prevention
 title: "Le vaginisme : comprendre ce trouble et se faire accompagner"

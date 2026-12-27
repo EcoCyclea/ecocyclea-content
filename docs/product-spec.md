@@ -1,7 +1,7 @@
 # Ecocyclea – Product Specification
 
-Version: 1.0 (initial draft)
-Date: November 21, 2026
+Version: 1.1
+Date: December 26, 2026
 Owner: Florian Dutronc
 Status: Draft – open for review
 
@@ -95,10 +95,13 @@ Both are delivered to the app through the same **remote content feed** (signed J
 
 ## 6. Monetization (Working Model)
 
-- One-time purchase (19,99 €) for premium features – preferred by French users per market research
-- Free tier: full core tracking, generous limits
-- Optional later subscription only for telehealth services (4,99 €/mois)
-- No ads. No data monetization. Ever.
+**Freemium with a subscription for premium features** (decision ADR-0009, 2026-12-26 — replaces the initial one-time-purchase model):
+
+- **Free tier (forever)**: full core cycle tracking, eco impact tracking, health articles and brand directory. During the user-acquisition phase the product scanner is also available with a generous monthly limit (e.g. 5 scans/month).
+- **Premium subscription** « Ecocyclea Premium » unlocks unlimited product scanning (beauty + food via Open Beauty Facts / Open Food Facts), detailed healthy/unhealthy verdicts, scan history, and advanced eco insights. Indicative pricing aligned with the French market (Clue Plus ≈ 40 €/an, Flo Premium ≈ 60 €/an): **4,99 €/month or 29,99 €/year** (annual plan highlighted, ~40 % discount), with a 7-day free trial.
+- **No ads. No data monetization. Ever.** The subscription is a pure feature gate: it never changes what data leaves the device (health data stays 100 % on-device, encrypted).
+- Optional later: a separate subscription only for telehealth services (not part of Premium).
+- No user accounts: the purchase is tied to the Apple/Google store account of the device; "Restore purchases" is mandatory (App Store requirement).
 
 ---
 

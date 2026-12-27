@@ -87,8 +87,28 @@ test('POST /submissions → 201 + code de 8 caractères + statut pending', async
 test('validation : url non-HTTPS, catégorie invalide, raison trop courte → 422', async () => {
   assert.equal((await postSubmission({ url: 'http://x.fr' })).status, 422);
   assert.equal((await postSubmission({ category: 'invalide' })).status, 422);
+  assert.equal((await postSubmission({ category: 'zero-dechet' })).status, 422);
   assert.equal((await postSubmission({ reason: 'court' })).status, 422);
   assert.equal((await postSubmission({ antiSpamToken: 'x' })).status, 422);
+});
+
+test('toutes les catégories du schéma brands.schema.json sont acceptées (201)', async () => {
+  // enum de schemas/brands.schema.json — doit rester synchronisé avec le worker.
+  const schemaCategories = [
+    'culottes-menstruelles',
+    'coupe-menstruelle',
+    'tampons-serviettes-bio',
+    'lingerie',
+    'beaute-soins',
+    'maison-entretien',
+    'associations',
+  ];
+  for (let i = 0; i < schemaCategories.length; i++) {
+    // jeton unique par catégorie pour éviter la rate limit (3/h par appareil).
+    const token = String.fromCharCode(97 + (i % 26)).repeat(31) + String(i);
+    const res = await postSubmission({ category: schemaCategories[i] }, token);
+    assert.equal(res.status, 201, `catégorie ${schemaCategories[i]}`);
+  }
 });
 
 test('rate limit : 3 soumissions/heure puis 429', async () => {
@@ -198,7 +218,7 @@ test('prefilledPrUrl supporte GitLab (GIT_PROVIDER=gitlab)', async (t) => {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      name: 'Marque GitLab', url: 'https://gl.fr', category: 'zero-dechet',
+      name: 'Marque GitLab', url: 'https://gl.fr', category: 'beaute-soins',
       reason: 'Test du fournisseur GitLab pour la PR préremplie.',
       antiSpamToken: 'e'.repeat(32),
     }),
@@ -408,7 +428,7 @@ test('soumission avec GITHUB_TOKEN → PR créée automatiquement, statut accept
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      name: 'Marque AutoPR', url: 'https://autopr.fr', category: 'zero-dechet',
+      name: 'Marque AutoPR', url: 'https://autopr.fr', category: 'beaute-soins',
       reason: 'Test de création automatique de PR à la soumission.',
       antiSpamToken: 'j'.repeat(32),
     }),

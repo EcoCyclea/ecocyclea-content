@@ -41,12 +41,17 @@ interface Env {
   RATE_LIMIT_PER_HOUR: string;
 }
 
+// Liste blanche = enum « categories » de schemas/brands.schema.json (source de
+// vérité) — identique à BRAND_CATEGORIES côté app. Toute divergence ici fait
+// échouer les soumissions de l'app avec un 422 « category hors liste blanche ».
 const BRAND_CATEGORIES = [
   'culottes-menstruelles',
   'coupe-menstruelle',
   'tampons-serviettes-bio',
-  'zero-dechet',
-  'lingerie-soins',
+  'lingerie',
+  'beaute-soins',
+  'maison-entretien',
+  'associations',
 ];
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // sans 0/O/1/I (lisibilité)

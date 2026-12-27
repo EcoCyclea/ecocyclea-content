@@ -20,7 +20,10 @@ links:
     source: "Assurance Maladie (ameli.fr)"
     description: "Traitements possibles (THM et alternatives), conseils d'hygiène de vie et précautions, sur le site officiel de l'Assurance Maladie."
 publishedAt: "2026-12-26"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-26"
+status: published
 ---
 
 La **ménopause** marque l'arrêt définitif des règles : elle est actée lorsqu'aucune règle n'est survenue depuis **12 mois**. En France, elle survient naturellement entre **45 et 55 ans**, avec un âge moyen autour de **51 ans**. On parle de ménopause **précoce** avant 40 ans et de ménopause **tardive** après 55 ans.

@@ -16,7 +16,10 @@ links:
     source: "QuestionSexualité (Santé publique France)"
     description: "The menstrual cycle step by step, on the official Santé publique France portal."
 publishedAt: "2026-12-01"
-status: draft
+validatedBy: "un médecin"
+validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedAt: "2026-12-01"
+status: published
 ---
 
 Your female sex hormones are of two types: **oestrogens** (estradiol, estrone and estriol) and **progesterone**. They are secreted by your ovaries in a cyclical rhythm — the **menstrual cycle** — of which your period is the visible manifestation. From puberty to menopause, you experience around 500 cycles, interrupted by pregnancies. This cycle is itself driven by two hormones produced by your brain: **FSH** (follicle-stimulating hormone) and **LH** (luteinizing hormone).

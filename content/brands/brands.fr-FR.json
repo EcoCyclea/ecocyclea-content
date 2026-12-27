@@ -650,6 +650,35 @@
         "fr-FR"
       ],
       "instagram": "@cutbyfred"
+    },
+    {
+      "id": "brand-0025",
+      "name": "Comme Avant",
+      "slug": "comme-avant",
+      "tagline": "Cosmétiques solides et zéro déchet fabriqués en France",
+      "description": "Savons, shampoings solides, dentifrices et déodorants solides fabriqués en France, sans emballage plastique, avec des formules courtes et des ingrédients d'origine naturelle.",
+      "categories": [
+        "beaute-soins"
+      ],
+      "labels": [
+        "made-in-france",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "Cosmétiques solides sans emballage plastique",
+        "Fabrication en France",
+        "Formules courtes, vegan",
+        "Économie d'eau et de plastique à l'usage"
+      ],
+      "score": 84,
+      "rubricVersion": "1.0",
+      "url": "https://www.comme-avant.com",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-27",
+      "regions": [
+        "fr-FR"
+      ]
     }
   ]
 }

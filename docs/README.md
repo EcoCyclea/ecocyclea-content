@@ -15,6 +15,7 @@ Product documentation for **Ecocyclea**, a privacy-first, gynecologist-endorsed 
 | [Feature Spec – Eco-Friendly Brand Directory](feature-spec-eco-brand-directory.md) | Curated list of ecological French brands with open user submissions and review workflow |
 | [Implementation Plan – Content Features](implementation-plan-content-features.md) | Phased plan, architecture, data model, and milestones for the two content features |
 | [Documentation Maintenance Protocol](doc-maintenance.md) | How these docs stay current during implementation: docs-as-code, DoD rules, CI checks, review rituals |
+| [Illustration & Icon Style](illustration-style.md) | Canonical folk-art floral style for all app illustrations/icons, with reference image and brand palette mapping |
 
 ## Source Material
 

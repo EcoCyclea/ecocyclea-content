@@ -19,8 +19,8 @@ links:
     url: "https://www.planning-familial.org/fr"
     source: "Planning Familial"
     description: "Adresse, conseil et délivrance gratuite et anonyme de la contraception d'urgence pour les mineur·es."
-validatedBy: "un médecin"
-validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Gynécologue-obstétricienne"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

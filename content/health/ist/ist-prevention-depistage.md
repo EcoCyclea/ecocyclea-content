@@ -19,8 +19,8 @@ links:
     url: "https://www.santepubliquefrance.fr/maladies-a-caracteristiques-genetiques/infections-sexuellement-transmissibles"
     source: "Santé publique France"
     description: "Dossier complet : modes de transmission, symptômes, prévention et traitements des principales IST."
-validatedBy: "un médecin"
-validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Gynécologue-obstétricienne"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published

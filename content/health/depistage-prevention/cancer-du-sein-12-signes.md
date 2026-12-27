@@ -4,7 +4,7 @@ slug: cancer-du-sein-12-signes
 category: depistage-prevention
 title: "Cancer du sein : les 12 signes à connaître, illustrés par les citrons"
 summary: "Une boule, une fossette, un écoulement du mamelon, une peau en « peau d'orange »… L'image des 12 citrons de la campagne Know Your Lemons résume les 12 signes d'alerte du cancer du sein à surveiller."
-tags: [cancer, sein, depistage, autopalpation, prevention, signes]
+tags: [cancer, sein, depistage, autopalpie, prevention, signes]
 spotlight: false
 links:
   - label: "Dépistage organisé du cancer du sein (50–74 ans)"
@@ -23,8 +23,8 @@ links:
     url: "https://knowyourlemons.org/"
     source: "Know Your Lemons / Worldwide Breast Cancer"
     description: "Campagne internationale à l'origine de l'image des 12 citrons illustrant les signes du cancer du sein (image ci-dessous)."
-validatedBy: "un médecin"
-validatedByTitle: "membre du comité de relecture ecocyclea"
+validatedBy: "Dr Anne-Julie Verriere"
+validatedByTitle: "Gynécologue-obstétricienne"
 validatedAt: "2026-11-24"
 publishedAt: "2026-11-25"
 status: published
@@ -57,7 +57,7 @@ La campagne internationale **« Know Your Lemons »** (Worldwide Breast Cancer) 
 
 > **À retenir** : la plupart de ces signes ne signifient pas un cancer (kyste, infection…), mais **tout changement inhabituel et persistant mérite une consultation** sans attendre.
 
-## L'autopalpation : un geste simple
+## L'autopalpie : un geste simple
 
 Une fois par mois, devant un miroir puis allongée, observe tes seins (bras levés puis baissés) et palpe-les du bout des doigts, à la recherche d'une boule ou d'un changement. Connais ton corps : c'est toi qui dépisteras le plus tôt un changement.
 
@@ -73,5 +73,5 @@ Non : la majorité des boules sont bénignes (kyste, fibroadénome). Seul un exa
 **Les hommes peuvent-ils avoir un cancer du sein ?**
 Oui, rarement (moins de 1 % des cas) : tout changement du sein chez un homme mérite aussi un avis médical.
 
-**Faut-il faire une autopalpation même entre 50 et 74 ans ?**
-Oui : l'autopalpation complète le dépistage organisé, elle ne le remplace pas. La mammographie reste l'examen de référence.
+**Faut-il faire une autopalpie même entre 50 et 74 ans ?**
+Oui : l'autopalpie complète le dépistage organisé, elle ne le remplace pas. La mammographie reste l'examen de référence.

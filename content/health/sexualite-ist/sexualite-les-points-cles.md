@@ -1,7 +1,7 @@
 ---
 id: art-0016
 slug: sexualite-les-points-cles
-category: mon-cycle
+category: sexualite-ist
 title: "Sexualité : le résumé des 6 grands thèmes du CNGOF"
 summary: "Physiologie du rapport sexuel, orgasme, premiers rapports, douleurs, vaginisme, sexualité à la ménopause : voici le résumé de chaque item de la page « Sexualité » du Collège national des gynécologues et obstétriciens français (CNGOF)."
 tags: [sexualite, cngof, rapport-sexuel, orgasme, vaginisme, dyspareunie, premiers-rapports, menopause]

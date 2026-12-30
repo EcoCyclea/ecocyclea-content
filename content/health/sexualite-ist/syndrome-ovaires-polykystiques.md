@@ -1,7 +1,7 @@
 ---
 id: art-0015
 slug: syndrome-ovaires-polykystiques
-category: mon-cycle
+category: sexualite-ist
 title: "SOPK : syndrome des ovaires polykystiques, comprendre et traiter"
 summary: "Trouble hormonal fréquent chez la femme en âge de procréer : cycles irréguliers, acné, pilosité excessive, difficultés à concevoir… Comprends ce qu'est le SOPK (ou SMOP), comment il se diagnostique et quels traitements existent."
 tags: [sopk, smop, ovaires-polykystiques, trouble-hormonal, cycle-irregulier, infertilite]

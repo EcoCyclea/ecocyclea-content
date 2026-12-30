@@ -57,3 +57,11 @@ Retour free : `setEntitlements({ planId: 'free', expiresAt: null, lastSyncedAt: 
   démarrage dans `AppNavigator`) resynchronise silencieusement les entitlements.
 - Pas de serveur de validation de reçu : la confiance repose sur StoreKit.
   Si un backend HDS arrive un jour, la validation serveur s'ajoutera ici (ADR-0009).
+
+## 6. Scan caméra (VisionCamera v3, pré-Nitro)
+
+- Dépendances : `react-native-vision-camera@^3` + `react-native-worklets-core` (PAS la v4+, qui exige Nitro — incompatible build Debug source, cf. `ios/Podfile`). `pod install` requis.
+- Détection auto du code-barres via `useCodeScanner` (EAN-13/8, code-128) + saisie manuelle en fallback.
+- Verdict via bases ouvertes keyless : **Open Beauty Facts** (beauté) puis **Open Food Facts** (alimentation/ménager), `src/data/services/scanService.ts`. Seul le code-barres est envoyé, uniquement sur scan explicite ; verdict persisté localement chiffré.
+- Gate : 3 scans gratuits/mois en free (`FREE_SCAN_LIMIT_PER_MONTH`), illimité + historique en premium. Yuka / 50 millions (QuelProduit) : pas d'API publique → liens externes.
+- iOS : `NSCameraUsageDescription` ajouté à `Info.plist` ; Android : permission `CAMERA` (non requise) dans le manifest.

@@ -1,7 +1,7 @@
 ---
 id: art-0005
 slug: ist-prevention-depistage
-category: ist
+category: sexualite-ist
 title: "Sexually transmitted infections (STIs): prevention, symptoms and screening"
 summary: "Chlamydia, gonococcus, syphilis, HIV, HPV, herpes… STIs are transmitted during unprotected sex and are often without symptoms. Prevention, regular screening and treatment: what you need to know."
 tags: [sti, screening, prevention, condom, sexual-health]

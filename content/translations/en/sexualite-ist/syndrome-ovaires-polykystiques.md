@@ -1,7 +1,7 @@
 ---
 id: art-0015
 slug: syndrome-ovaires-polykystiques
-category: mon-cycle
+category: sexualite-ist
 title: "PCOS: polycystic ovary syndrome — understanding and treatment"
 summary: "A common hormonal condition in women of childbearing age: irregular cycles, acne, excess hair growth, difficulty conceiving… Understand what PCOS is, how it is diagnosed and what treatments exist."
 tags: [pcos, polycystic-ovary-syndrome, hormonal-disorder, irregular-cycle, infertility]

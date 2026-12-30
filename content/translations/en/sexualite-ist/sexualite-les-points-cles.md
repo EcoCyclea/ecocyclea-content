@@ -1,7 +1,7 @@
 ---
 id: art-0016
 slug: sexualite-les-points-cles
-category: mon-cycle
+category: sexualite-ist
 title: "Sexuality: a summary of the CNGOF's 6 key topics"
 summary: "Sexual physiology, orgasm, first intercourse, pain during sex, vaginismus, sexuality at menopause and beyond: a summary of each item on the CNGOF's « Sexualité » page (French College of Gynaecologists and Obstetricians)."
 tags: [sexuality, cngof, sex, orgasm, vaginismus, dyspareunia, first-intercourse, menopause]

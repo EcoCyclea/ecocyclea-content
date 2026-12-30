@@ -705,6 +705,38 @@
       "regions": [
         "fr-FR"
       ]
+    },
+    {
+      "id": "brand-0027",
+      "name": "Pimpant",
+      "slug": "pimpant",
+      "tagline": "Cosmétiques solides et produits ménagers rechargeables fabriqués en Normandie",
+      "description": "Cosmétiques solides certifiés COSMOS Natural et produits ménagers certifiés Éco-détergent, fabriqués dans l’usine de la marque à Dives-sur-Mer (Calvados). Flacons rechargeables, formulations vegan à 95 % minimum d’ingrédients d’origine naturelle.",
+      "categories": [
+        "beaute-soins",
+        "maison-entretien"
+      ],
+      "labels": [
+        "made-in-france",
+        "ecocert",
+        "vegan"
+      ],
+      "sustainabilityHighlights": [
+        "Fabrication dans l’usine de la marque à Dives-sur-Mer (Calvados)",
+        "Cosmétiques certifiés COSMOS Natural par Ecocert",
+        "Produits ménagers certifiés Éco-détergent Ecocert Greenlife",
+        "Système de flacons rechargeables anti-emballage",
+        "Formulations vegan, 95 % minimum d’ingrédients d’origine naturelle"
+      ],
+      "score": 88,
+      "rubricVersion": "1.0",
+      "url": "https://www.pimpant.com/",
+      "priceRange": "€€",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2026-12-29",
+      "regions": [
+        "fr-FR"
+      ]
     }
   ]
 }

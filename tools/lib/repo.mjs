@@ -29,7 +29,7 @@ export const HEALTH_CATEGORIES = [
   'mon-cycle',
   'contraception',
   'depistage-prevention',
-  'ist',
+  'sexualite-ist',
   'endometriose',
   'fertilite-grossesse',
   'menopause',

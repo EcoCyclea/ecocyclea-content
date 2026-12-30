@@ -1,7 +1,7 @@
 ---
 id: art-0021
 slug: vaginisme-comprendre-et-accompagner
-category: depistage-prevention
+category: sexualite-ist
 title: "Le vaginisme : comprendre ce trouble et se faire accompagner"
 summary: "Le vaginisme se manifeste par une contraction involontaire des muscles du périnée qui rend la pénétration difficile ou impossible. Ce n'est pas une fatalité : une prise en charge pluridisciplinaire permet une guérison dans la grande majorité des cas."
 tags: [vaginisme, dyspareunie, sante-sexuelle, perinee, kinesitherapie, sexotherapie]

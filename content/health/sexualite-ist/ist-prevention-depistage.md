@@ -1,7 +1,7 @@
 ---
 id: art-0005
 slug: ist-prevention-depistage
-category: ist
+category: sexualite-ist
 title: "Infections sexuellement transmissibles (IST) : prévention, symptômes et dépistage"
 summary: "Chlamydia, gonocoque, syphilis, VIH, HPV, herpès… Les IST se transmettent lors de rapports non protégés et sont souvent sans symptômes. Prévention, dépistage régulier et traitement : ce qu'il faut savoir."
 tags: [ist, depistage, prevention, preservatif, sante-sexuelle]

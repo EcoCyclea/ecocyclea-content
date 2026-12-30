@@ -1,7 +1,7 @@
 ---
 id: art-0020
 slug: plaisir-sexuel-sante-sexuelle-approche-positive
-category: depistage-prevention
+category: sexualite-ist
 title: "Plaisir sexuel et santé sexuelle : l'approche positive de l'OMS"
 summary: "Selon l'OMS, la santé sexuelle est un état de bien-être physique, émotionnel, mental et social en matière de sexualité — pas seulement l'absence de maladie. Elle repose sur une approche positive et respectueuse, où le plaisir, le consentement et la sécurité ont toute leur place."
 tags: [sante-sexuelle, plaisir, consentement, sexualite, oms, bien-etre, clitoris]

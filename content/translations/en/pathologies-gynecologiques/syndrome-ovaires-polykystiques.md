@@ -1,28 +1,20 @@
 ---
 id: art-0015
 slug: syndrome-ovaires-polykystiques
-category: sexualite-ist
+category: pathologies-gynecologiques
 title: "PCOS: polycystic ovary syndrome — understanding and treatment"
 summary: "A common hormonal condition in women of childbearing age: irregular cycles, acne, excess hair growth, difficulty conceiving… Understand what PCOS is, how it is diagnosed and what treatments exist."
 tags: [pcos, polycystic-ovary-syndrome, hormonal-disorder, irregular-cycle, infertility]
 spotlight: false
 links:
+  - label: "PCOS (SMOP) — symptoms, diagnosis and treatments"
+    url: "https://www.elsan.care/fr/pathologie-et-traitement/maladies-gynecologiques/smop"
+    source: "Elsan (clinics group)"
+    description: "Full sheet on polycystic ovarian metabolic polyendocrine syndrome (SMOP, formerly PCOS): definition, causes, symptoms, 2023 Rotterdam criteria, treatments and complications."
   - label: "Polycystic ovary syndrome (PCOS)"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques"
-    source: "Ameli (Assurance Maladie)"
-    description: "The French Health Insurance (Ameli) dossier on polycystic ovary syndrome: understanding, diagnosis and treatment."
-  - label: "Understanding polycystic ovary syndrome"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/comprendre"
-    source: "Ameli (Assurance Maladie)"
-    description: "Definition, causes and mechanisms of PCOS: a hormonal imbalance of ovarian and pituitary origin, with excess androgens."
-  - label: "Symptoms, diagnosis and course of PCOS"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/symptomes-diagnostic-evolution"
-    source: "Ameli (Assurance Maladie)"
-    description: "The diagnostic criteria (Rotterdam criteria), the hormone blood test between day 2 and day 5 of the cycle, and the metabolic work-up."
-  - label: "Treatment of polycystic ovary syndrome"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/traitement"
-    source: "Ameli (Assurance Maladie)"
-    description: "Symptomatic treatments: lifestyle measures, anti-androgen hormone treatments and, in some cases, ovarian surgery."
+    url: "https://www.inserm.fr/dossier/syndrome-ovaires-polykystiques-sopk/"
+    source: "Inserm (French National Institute of Health and Medical Research)"
+    description: "Inserm's dossier on PCOS: mechanisms, symptoms, diagnosis and management, from a medical research perspective."
 publishedAt: "2026-12-26"
 validatedBy: "a physician"
 validatedByTitle: "member of the ecocyclea review committee"

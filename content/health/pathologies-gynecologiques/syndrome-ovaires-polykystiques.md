@@ -1,28 +1,20 @@
 ---
 id: art-0015
 slug: syndrome-ovaires-polykystiques
-category: sexualite-ist
+category: pathologies-gynecologiques
 title: "SOPK : syndrome des ovaires polykystiques, comprendre et traiter"
 summary: "Trouble hormonal fréquent chez la femme en âge de procréer : cycles irréguliers, acné, pilosité excessive, difficultés à concevoir… Comprends ce qu'est le SOPK (ou SMOP), comment il se diagnostique et quels traitements existent."
 tags: [sopk, smop, ovaires-polykystiques, trouble-hormonal, cycle-irregulier, infertilite]
 spotlight: false
 links:
-  - label: "Syndrome des ovaires polykystiques (SOPK / SMOP)"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques"
-    source: "Ameli (Assurance Maladie)"
-    description: "Le dossier de l'Assurance Maladie consacré au syndrome des ovaires polykystiques : comprendre, diagnostic et traitement."
-  - label: "Comprendre le syndrome des ovaires polykystiques"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/comprendre"
-    source: "Ameli (Assurance Maladie)"
-    description: "Définition, causes et mécanismes du SOPK : dérèglement hormonal d'origine ovarienne et hypophysaire, excès d'hormones androgènes."
-  - label: "Symptômes, diagnostic et évolution du SOPK"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/symptomes-diagnostic-evolution"
-    source: "Ameli (Assurance Maladie)"
-    description: "Les critères diagnostiques (critères de Rotterdam), le bilan hormonal entre le 2e et le 5e jour du cycle et le bilan métabolique."
-  - label: "Traitement du syndrome des ovaires polykystiques"
-    url: "https://www.ameli.fr/assure/sante/themes/syndrome-ovaires-polykystiques/traitement"
-    source: "Ameli (Assurance Maladie)"
-    description: "Les traitements symptomatiques : mesures hygiéno-diététiques, traitements hormonaux anti-androgènes et, dans certains cas, chirurgie ovarienne."
+  - label: "SMOP (SOPK) — symptômes, diagnostic et traitements"
+    url: "https://www.elsan.care/fr/pathologie-et-traitement/maladies-gynecologiques/smop"
+    source: "Elsan (groupe de cliniques)"
+    description: "Fiche complète sur le syndrome métabolique ovarien polyendocrinien (SMOP, ex-SOPK) : définition, causes, symptômes, critères de Rotterdam 2023, traitements et complications."
+  - label: "Syndrome des ovaires polykystiques (SOPK)"
+    url: "https://www.inserm.fr/dossier/syndrome-ovaires-polykystiques-sopk/"
+    source: "Inserm"
+    description: "Dossier de l'Inserm sur le SOPK : mécanismes, symptômes, diagnostic et prise en charge, point de vue de la recherche médicale."
 publishedAt: "2026-12-26"
 validatedBy: "un médecin"
 validatedByTitle: "membre du comité de relecture ecocyclea"

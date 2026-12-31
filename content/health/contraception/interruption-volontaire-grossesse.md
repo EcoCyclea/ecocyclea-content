@@ -1,7 +1,7 @@
 ---
 id: art-0017
 slug: interruption-volontaire-grossesse
-category: fertilite-grossesse
+category: contraception
 title: "IVG en France : délais, méthodes et suivi"
 summary: "En France, toute femme enceinte, majeure ou mineure, peut demander une interruption volontaire de grossesse (IVG) dans le respect du délai légal. Délais, deux méthodes possibles (médicamenteuse ou instrumentale), consultations préalables et suivi après l'IVG."
 tags: [ivg, interruption-volontaire-grossesse, grossesse, delais, methodes, suivi, contraception]

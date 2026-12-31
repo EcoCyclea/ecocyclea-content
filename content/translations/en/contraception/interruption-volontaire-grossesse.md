@@ -1,7 +1,7 @@
 ---
 id: art-0017
 slug: interruption-volontaire-grossesse
-category: fertilite-grossesse
+category: contraception
 title: "Abortion (IVG) in France: time limits, methods and follow-up"
 summary: "In France, any pregnant woman, adult or minor, can request a voluntary termination of pregnancy (IVG) within the legal time limit. Time limits, the two possible methods (medical or surgical), the mandatory prior consultations and post-abortion follow-up."
 tags: [abortion, ivg, voluntary-termination-of-pregnancy, pregnancy, time-limits, methods, follow-up, contraception]

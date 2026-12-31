@@ -24,9 +24,10 @@
         "contraception",
         "depistage-prevention",
         "sexualite-ist",
-        "endometriose",
+        "pathologies-gynecologiques",
         "fertilite-grossesse",
-        "menopause"
+        "menopause",
+        "sante-mentale"
       ]
     },
     "title": { "type": "string", "minLength": 10, "maxLength": 120 },

@@ -39,7 +39,7 @@ Un comprimé oublié arrive à tout le monde. **Ce n'est pas automatiquement un 
 
 ## Utiliser l'outil dédié
 
-L'outil **OubliPilule** (lien ci-dessus), basé sur les recommandations 2019 de la FSRH, te guide **étape par étape** selon ta situation : type de pilule, nombre de comprimés oubliés, moment du cycle, date du dernier rapport. Il indique précisément s'il faut prendre un comprimé, utiliser une protection complémentaire, ou recourir à la contraception d'urgence.
+L'outil **[OubliPilule](https://oubli.formagyn.fr/story_html5.html)** (lien cliquable ci-dessus et dans « Sources & liens utiles » en bas d'article), basé sur les recommandations 2019 de la FSRH, te guide **étape par étape** selon ta situation : type de pilule, nombre de comprimés oubliés, moment du cycle, date du dernier rapport. Il indique précisément s'il faut prendre un comprimé, utiliser une protection complémentaire, ou recourir à la contraception d'urgence.
 
 ## Quand consulter ?
 

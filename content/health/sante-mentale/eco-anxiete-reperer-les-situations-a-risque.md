@@ -1,7 +1,7 @@
 ---
 id: art-0018
 slug: eco-anxiete-reperer-les-situations-a-risque
-category: depistage-prevention
+category: sante-mentale
 title: "Éco-anxiété : repérer les situations à risque et en parler"
 summary: "L'éco-anxiété est une détresse psychologique liée à la crise environnementale, le plus souvent modérée. Voici comment la reconnaître, quand consulter et quels leviers existent pour aller mieux."
 tags: [eco-anxiete, sante-mentale, climat, environnement, prevention]

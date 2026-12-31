@@ -1,7 +1,7 @@
 ---
 id: art-0018
 slug: eco-anxiete-reperer-les-situations-a-risque
-category: depistage-prevention
+category: sante-mentale
 title: "Eco-anxiety: recognizing situations at risk and talking about it"
 summary: "Eco-anxiety is a psychological distress linked to the environmental crisis, most often moderate. How to recognize it, when to seek help, and what levers exist to feel better."
 tags: [eco-anxiety, mental-health, climate, environment, prevention]

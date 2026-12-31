@@ -39,7 +39,7 @@ A forgotten tablet happens to everyone. **It does not automatically mean contrac
 
 ## Use the dedicated tool
 
-The **MissedPill** tool (link above), based on the 2019 FSRH recommendations, guides you **step by step** according to your situation: type of pill, number of missed tablets, point in the cycle, date of last intercourse. It tells you precisely whether to take a tablet, use additional protection, or resort to emergency contraception.
+The **[MissedPill](https://oubli.formagyn.fr/story_html5.html)** tool (clickable link above and in "Sources & useful links" at the bottom of the article), based on the 2019 FSRH recommendations, guides you **step by step** according to your situation: type of pill, number of missed tablets, point in the cycle, date of last intercourse. It tells you precisely whether to take a tablet, use additional protection, or resort to emergency contraception.
 
 ## When to consult?
 

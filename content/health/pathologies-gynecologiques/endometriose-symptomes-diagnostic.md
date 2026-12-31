@@ -1,7 +1,7 @@
 ---
 id: art-0006
 slug: endometriose-symptomes-diagnostic
-category: endometriose
+category: pathologies-gynecologiques
 title: "Endométriose : symptômes, diagnostic et parcours de soins"
 summary: "L'endométriose touche environ 1 femme sur 10. Douleurs de règles intenses, douleurs chroniques, fatigue, parfois infertilité : les signes à connaître et la démarche diagnostique recommandée par la HAS."
 tags: [endometriose, douleurs, diagnostic, fertilite, parcours-soins]

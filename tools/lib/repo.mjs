@@ -30,9 +30,10 @@ export const HEALTH_CATEGORIES = [
   'contraception',
   'depistage-prevention',
   'sexualite-ist',
-  'endometriose',
+  'pathologies-gynecologiques',
   'fertilite-grossesse',
   'menopause',
+  'sante-mentale',
 ];
 
 export const BRAND_CATEGORIES = [

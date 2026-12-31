@@ -1,7 +1,7 @@
 ---
 id: art-0006
 slug: endometriose-symptomes-diagnostic
-category: endometriose
+category: pathologies-gynecologiques
 title: "Endometriosis: symptoms, diagnosis and care pathway"
 summary: "Endometriosis affects about 1 in 10 women. Severe period pain, chronic pain, fatigue, sometimes infertility: the signs to know and the diagnostic approach recommended by the HAS."
 tags: [endometriosis, pain, diagnosis, fertility, care-pathway]

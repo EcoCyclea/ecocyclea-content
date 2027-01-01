@@ -26,6 +26,8 @@ validatedAt: "2026-12-26"
 status: published
 ---
 
+> **Oubli de pilule : l'outil pour savoir immédiatement quoi faire** — [OubliPilule · oubli.formagyn.fr](https://oubli.formagyn.fr/story_html5.html) te guide étape par étape selon ta pilule et le moment du cycle (recommandations FSRH 2019).
+
 Un comprimé oublié arrive à tout le monde. **Ce n'est pas automatiquement un échec de contraception** : la conduite à tenir dépend du **délai** écoulé et du **moment du cycle** (début, milieu ou fin de plaquette). Voici les grands principes, puis un outil pour dérouler ta situation pas à pas.
 
 ## Les règles générales

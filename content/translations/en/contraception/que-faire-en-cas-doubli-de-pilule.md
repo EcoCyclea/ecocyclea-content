@@ -26,6 +26,8 @@ validatedAt: "2026-12-26"
 status: published
 ---
 
+> **Missed pill: the tool to know right away what to do** — [MissedPill · oubli.formagyn.fr](https://oubli.formagyn.fr/story_html5.html) walks you step by step through your pill type and the point in the cycle (2019 FSRH recommendations).
+
 A forgotten tablet happens to everyone. **It does not automatically mean contraception has failed**: what to do depends on the **delay** and the **point in the cycle** (beginning, middle or end of the pack). Here are the general principles, then a tool to walk through your situation step by step.
 
 ## General rules

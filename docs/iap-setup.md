@@ -1,5 +1,8 @@
 # Achat in-app Premium — setup Apple (StoreKit) & tests
 
+Version: 1.0
+Date: January 1, 2027
+
 L'abonnement Premium est géré par **StoreKit** via `react-native-iap` v13
 (pas de Nitro — compatible avec le build Debug source du repo, voir `ios/Podfile`).
 Aucun contenu de santé n'est transmis à Apple : seuls les **entitlements**

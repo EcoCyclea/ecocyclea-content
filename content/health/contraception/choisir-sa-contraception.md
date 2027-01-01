@@ -21,10 +21,12 @@ links:
     description: "Consultations gratuites et anonymes pour les mineur·es, information sur la contraception."
 validatedBy: "Dr Anne-Julie Verriere"
 validatedByTitle: "Gynécologue-obstétricienne"
-validatedAt: "2026-11-24"
-publishedAt: "2026-11-25"
+validatedAt: "2027-01-01"
+publishedAt: "2027-01-01"
 status: published
 ---
+
+![Panorama des méthodes contraceptives illustrées — préservatifs, stérilet, pilule, implant, patch, anneau, diaphragme, ligature des trompes et vasectomie — illustration d'Anne-Julie](https://pub-4ed0896b10b246d3b0edc068869d7a69.r2.dev/assets/articles/choisir-sa-contraception-methods.png)
 
 Il n'existe pas de « meilleure » contraception : seulement celle qui correspond à ta vie, ton corps et tes projets. Le choix se fait idéalement avec un médecin, un·e gynécologue, une sage-femme ou dans un planning familial.
 

@@ -21,10 +21,12 @@ links:
     description: "Free and anonymous consultations for minors, and information about contraception."
 validatedBy: "Dr Anne-Julie Verriere"
 validatedByTitle: "Gynecologist-obstetrician"
-validatedAt: "2026-11-24"
-publishedAt: "2026-11-25"
+validatedAt: "2027-01-01"
+publishedAt: "2027-01-01"
 status: published
 ---
+
+![Overview of contraceptive methods illustrated — condoms, IUD, pill, implant, patch, ring, diaphragm, tubal ligation and vasectomy — illustration by Anne-Julie](https://pub-4ed0896b10b246d3b0edc068869d7a69.r2.dev/assets/articles/choisir-sa-contraception-methods.png)
 
 There is no "best" contraception — only the one that fits your life, your body and your plans. The choice is ideally made with a doctor, a gynecologist, a midwife, or at a family planning centre.
 

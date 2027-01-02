@@ -24,9 +24,11 @@ aucune catégorie, et le schéma leur imposait un niveau de prix absurde.
    l'app : pertinent pour un produit, absurde pour une association. Les entrées
    existantes le conservent. L'app n'affiche la ligne « Niveau de prix » que
    lorsqu'elle est présente.
-3. **Première entrée** : Règles Élémentaires (`brand-0024`, score 90, revue
-   Équipe Ecocyclea le 2026-12-26), catégories `["associations"]`, sans
-   `priceRange`.
+3. **Premières entrées** : ENDOmind (`brand-0028`, endométriose) et Asso'SOPK
+   (`brand-0029`, syndrome des ovaires polykystiques), catégories
+   `["associations"]`, sans `priceRange`, score 90, revue Équipe Ecocyclea le
+   2027-01-01 (Règles Élémentaires, initialement retenue ici, a été retirée de
+   l'annuaire — cf. PR #47).
 4. **La grille de revue v1.0 s'applique telle quelle** (matériaux, empreinte
    France, durabilité, labels, emballage/fin de vie) ; les associations sont
    scorées sur leurs actions et leur impact vérifiable. Un label « association »

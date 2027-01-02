@@ -73,7 +73,10 @@
             "type": "string",
             "pattern": "^@?[a-zA-Z0-9._]{1,30}$"
           },
-          "priceRange": { "enum": ["€", "€€", "€€€"] },
+          "priceRange": {
+            "enum": ["€", "€€", "€€€"],
+            "description": "Optionnel : absent pour la catégorie « associations » (acteur non commercial)."
+          },
           "reviewedBy": { "type": "string", "minLength": 2, "maxLength": 80 },
           "reviewedAt": { "type": "string", "format": "date" },
           "regions": {

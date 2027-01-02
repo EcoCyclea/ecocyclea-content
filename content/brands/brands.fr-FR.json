@@ -711,6 +711,57 @@
       "regions": [
         "fr-FR"
       ]
+    },
+    {
+      "id": "brand-0028",
+      "name": "ENDOmind",
+      "slug": "endomind",
+      "tagline": "Association de patientes mobilisée contre l'endométriose depuis 2014",
+      "description": "Association de patientes fondée en 2014 : information, accompagnement et plaidoyer pour les personnes atteintes d'endométriose. ENDOmind lutte contre l'errance diagnostique, sensibilise le grand public et les soignants, soutient la recherche et contribue à la Stratégie nationale.",
+      "categories": [
+        "associations"
+      ],
+      "labels": [],
+      "sustainabilityHighlights": [
+        "Information et accompagnement des patientes atteintes d'endométriose",
+        "Lutte contre l'errance diagnostique, qui dure encore ~10 ans en moyenne",
+        "Sensibilisation du grand public et des professionnels de santé",
+        "Contribution à la Stratégie nationale de lutte contre l'endométriose",
+        "Soutien à la recherche et plaidoyer auprès des institutions"
+      ],
+      "score": 90,
+      "rubricVersion": "1.0",
+      "url": "https://www.endomind.org/",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2027-01-01",
+      "regions": [
+        "fr-FR"
+      ]
+    },
+    {
+      "id": "brand-0029",
+      "name": "Asso'SOPK",
+      "slug": "asso-sopk",
+      "tagline": "Informer, soutenir et faire reconnaître le syndrome des ovaires polykystiques (SOPK)",
+      "description": "Association loi 1901 qui informe, soutient et accompagne les femmes concernées par le syndrome des ovaires polykystiques (SOPK, aussi appelé SOMP). Elle sensibilise à cette pathologie fréquente mais souvent méconnue et agit pour une meilleure reconnaissance et prise en charge.",
+      "categories": [
+        "associations"
+      ],
+      "labels": [],
+      "sustainabilityHighlights": [
+        "Information et soutien aux femmes atteintes du SOPK (SOMP)",
+        "Sensibilisation à un syndrome fréquent mais souvent méconnu",
+        "Ressources, ateliers et communauté d'entraide pour les patientes",
+        "Plaidoyer pour une meilleure connaissance et prise en charge du syndrome"
+      ],
+      "score": 90,
+      "rubricVersion": "1.0",
+      "url": "https://asso-sopk.com/",
+      "reviewedBy": "Équipe Ecocyclea",
+      "reviewedAt": "2027-01-01",
+      "regions": [
+        "fr-FR"
+      ]
     }
   ]
 }
